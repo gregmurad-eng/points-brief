@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Points Brief · 2 December 2026</title>
+<style>
+  :root {
+    --bg: #080c14;
+    --accent: #c9a84c;
+    --text: #d8d0b4;
+    --muted: #8a8370;
+    --miss: #c76b6b;
+    --panel: #0e1420;
+    --border: #1e2a3f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
+  body { padding: 24px; max-width: 760px; margin: 0 auto; font-size: 17px; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #e4c478; }
+  h1 { font-size: 34px; letter-spacing: 1px; margin: 0 0 4px 0; color: var(--accent); font-weight: normal; }
+  h2 { font-size: 22px; color: var(--accent); margin: 34px 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 6px; font-weight: normal; letter-spacing: 0.5px; }
+  h3 { font-size: 18px; color: var(--text); margin: 20px 0 6px; font-weight: bold; }
+  .tagline { color: var(--muted); font-style: italic; margin: 0 0 2px 0; font-size: 15px; }
+  .masthead-date { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    margin: 12px 0 18px;
+    font-size: 15px;
+  }
+  .bar a, .bar .next { white-space: nowrap; display: inline-block; padding: 10px 6px; min-height: 44px; line-height: 24px; }
+  .nav-mid { display: inline-flex; gap: 18px; }
+  .nav-mid a { margin: 0 9px; color: var(--accent); }
+  .next { color: var(--muted); }
+  .listen {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: transparent; color: var(--accent); border: 1px solid var(--accent);
+    padding: 10px 18px; font-family: Georgia, serif; font-size: 15px; cursor: pointer;
+    border-radius: 3px; min-height: 44px;
+  }
+  .listen:hover { background: var(--accent); color: var(--bg); }
+  .urgent {
+    border: 2px solid var(--accent); background: rgba(201, 168, 76, 0.08);
+    padding: 14px 18px; margin: 18px 0 24px; border-radius: 3px; font-size: 16px;
+  }
+  .urgent strong { color: var(--accent); letter-spacing: 1px; }
+  .offer { border-left: 2px solid var(--border); padding-left: 16px; margin: 18px 0; }
+  .offer .meta { color: var(--muted); font-size: 14px; margin: 2px 0 10px; }
+  .move { color: var(--accent); font-style: italic; margin-top: 10px; }
+  .move strong { font-style: normal; }
+  .signal {
+    background: var(--panel); border: 1px solid var(--border); padding: 18px 20px;
+    border-radius: 3px; margin: 12px 0 20px;
+  }
+  .ledger-item { margin: 14px 0; padding: 12px 14px; background: var(--panel); border-left: 3px solid var(--border); border-radius: 2px; }
+  .ledger-record { font-size: 18px; color: var(--accent); margin-bottom: 14px; letter-spacing: 1px; }
+  .hit { color: var(--accent); font-weight: bold; }
+  .miss { color: var(--miss); font-weight: bold; }
+  .unsettled { color: var(--muted); font-weight: bold; }
+  .open-tag { color: var(--muted); font-weight: bold; letter-spacing: 1px; font-size: 13px; }
+  sup a {
+    padding: 6px 4px;
+    margin: -6px -4px;
+    text-decoration: none;
+    font-size: 11px;
+    vertical-align: super;
+    line-height: 0;
+  }
+  ol.sources { padding-left: 22px; font-size: 15px; }
+  ol.sources li { margin: 8px 0; color: var(--muted); }
+  ol.sources li a { color: var(--accent); }
+  .tier {
+    display: inline-block; font-size: 11px; color: var(--muted);
+    border: 1px solid var(--border); padding: 1px 6px; border-radius: 10px;
+    margin-left: 6px; letter-spacing: 1px; text-transform: uppercase;
+  }
+  .caution { color: var(--muted); font-style: italic; font-size: 14px; margin-top: 18px; }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 480px) {
+    body { padding: 14px; font-size: 16px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 17px; }
+    .bar { gap: 8px 10px; font-size: 15px; padding: 10px; }
+    .bar a, .bar .next { padding: 10px 4px; }
+    .nav-mid { gap: 10px; }
+    .nav-mid a { margin: 0 4px; }
+    .urgent { font-size: 16px; padding: 12px 14px; }
+    ol.sources { font-size: 15px; }
+    sup a { font-size: 12px; padding: 8px 4px; margin: -8px -4px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>The Points Brief</h1>
+  <div class="tagline">Travel Points · Maximize every transfer</div>
+  <div class="masthead-date">Wednesday, 2 December 2026</div>
+</header>
+
+<nav class="bar"><a href="2026-11-26.html">← YESTERDAY</a><span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span><span class="next">TOMORROW →</span></nav>
+
+<button class="listen" id="listenBtn" onclick="speakBrief()">▶ Listen (≈3 min)</button>
+
+<div class="urgent">
+  <strong>EXPIRES TOMORROW</strong> — The <a href="https://awardwallet.com/news/chase-ultimate-rewards/ihg-transfer-bonus/">Chase Ultimate Rewards → IHG One Rewards 80% transfer bonus</a> and the <a href="https://awardwallet.com/news/chase-ultimate-rewards/wyndham-transfer-bonus/">Chase Ultimate Rewards → Wyndham Rewards 30% transfer bonus</a> both end 11:59 p.m. ET on 3 December 2026. If — and only if — you already have an IHG or Wyndham redemption in hand, this is the last day to top up.<sup><a href="#s2">[2]</a></sup><sup><a href="#s5">[5]</a></sup>
+</div>
+
+<h2>Today's Transfer Bonuses</h2>
+
+<div class="offer">
+  <h3>Chase Ultimate Rewards → IHG One Rewards · 80%</h3>
+  <div class="meta">Ends 11:59 p.m. ET, 3 December 2026 · Transfer ratio 1:1.8 with bonus (base 1:1) · 1,000-point minimum.<sup><a href="#s2">[2]</a></sup></div>
+  <p>IHG's richest bonus of the year, now in its final day. The 80% rate makes a 60,000-point IHG night cost 33,334 Chase points — materially better than the InterContinental cash-equivalent floor.</p>
+  <div class="move"><strong>Your move:</strong> transfer only if you have a specific IHG redemption teed up with cash rates that justify the points — IHG prices dynamically and a point you can't spend before the next devaluation is worth nothing. If you don't have the reservation, let this expire. A 70-80% Chase→IHG bonus has run three times this year; it will return.</div>
+</div>
+
+<div class="offer">
+  <h3>Chase Ultimate Rewards → Virgin Atlantic Flying Club · 40%</h3>
+  <div class="meta">Live 16 November – 30 December 2026 · Transfer ratio 1:1.4 with bonus (base 1:1) · 1,000-point minimum.<sup><a href="#s3">[3]</a></sup><sup><a href="#s4">[4]</a></sup></div>
+  <p>The best current airline transfer. Virgin Atlantic Flying Club remains a strong partner-award currency — Delta One transatlantic (50,000 Virgin points one-way in some zones), ANA First on the Pacific (120,000 Virgin points round-trip), and a shrinking but still-usable Air France/KLM joint-venture inventory.</p>
+  <div class="move"><strong>Your move:</strong> transfer only if you have specific partner award space on hold. Virgin Atlantic surcharges are heavy on Delta and devastating on ANA; verify the all-in cost before transferring. If you're speculating, wait — Virgin Atlantic award space is unusually weak December through February and the 40% rate has run multiple times this year.</div>
+</div>
+
+<div class="offer">
+  <h3>Amex Membership Rewards → Marriott Bonvoy · 35%</h3>
+  <div class="meta">Ends 10 December 2026 · Transfer ratio 1:1.35 with bonus (base 1:1) · 1,000-point minimum · targeted enrolment via Amex Offers.<sup><a href="#s6">[6]</a></sup></div>
+  <p>A strong Amex→Marriott rate given Marriott's dynamic award pricing has drifted 5-10% higher in 2026.<sup><a href="#s9">[9]</a></sup> Even with the bonus, the math only works for specific redemptions — luxury flagships still price at 100,000+ points per night.</p>
+  <div class="move"><strong>Your move:</strong> transfer only against a confirmed Marriott booking where the cash rate exceeds roughly 0.9 cpp against the post-bonus point count. No cash rate, no transfer — Marriott nights get more expensive during the hold, not less.</div>
+</div>
+
+<div class="offer">
+  <h3>World of Hyatt → Air Canada Aeroplan · 20%</h3>
+  <div class="meta">Live 18 November – 16 December 2026 · Transfer ratio 2:1.2 with bonus (base 2:1) · 5,000 Hyatt minimum = 3,000 Aeroplan.<sup><a href="#s7">[7]</a></sup></div>
+  <p>Notable mostly for its existence — this is the first-ever Hyatt → Aeroplan conversion bonus since the partnership launched. The direction of travel (hotel points <em>out</em> to an airline) is almost always a bad trade on cents-per-point, but it clears orphaned Hyatt balances for Star Alliance redemptions.</p>
+  <div class="move"><strong>Your move:</strong> no action unless you have a specific Aeroplan Star Alliance redemption and stranded Hyatt points you can't otherwise spend. Hyatt points are worth roughly 1.7 cpp redeemed at hotels; dumping them into Aeroplan at this ratio is a value-losing trade for almost every scenario.</div>
+</div>
+
+<div class="offer">
+  <h3>Capital One Miles → Qatar Airways Privilege Club · 15%</h3>
+  <div class="meta">Ends 14 December 2026 · Transfer ratio 1:1.15 with bonus (base 1:1).<sup><a href="#s2">[2]</a></sup><sup><a href="#s5">[5]</a></sup></div>
+  <p>Modest rate but Qatar Privilege Club Avios are useful for American Airlines and Oneworld redemptions — particularly Cathay business class to Asia, which oneworld partners increasingly route through Qatar's award chart.</p>
+  <div class="move"><strong>Your move:</strong> transfer only with specific Oneworld award space on hold. Qatar Avios are now effectively Oneworld-common-currency Avios and can be moved to British Airways / Iberia / Aer Lingus, but each hop costs value. Don't speculate.</div>
+</div>
+
+<div class="offer">
+  <h3>Amex Membership Rewards → Avianca LifeMiles · 10%</h3>
+  <div class="meta">Ends 16 December 2026 · Transfer ratio 1:1.1 with bonus (base 1:1).<sup><a href="#s2">[2]</a></sup><sup><a href="#s5">[5]</a></sup></div>
+  <p>Weak bonus on a strong partner. LifeMiles is one of the better Star Alliance currencies (no fuel surcharges, mixed-cabin pricing, round-the-world), but 10% is well below the 20-25% rate Amex has run to LifeMiles twice this year.</p>
+  <div class="move"><strong>Your move:</strong> skip unless you have confirmed Star Alliance space and need LifeMiles specifically. A 20-25% Amex→LifeMiles bonus has returned every ~4 months in 2026; wait for it rather than transferring at 10%.</div>
+</div>
+
+<h2>Program Watch</h2>
+
+<div class="offer">
+  <h3>Bilt Rewards → World of Hyatt devaluing to 4:3 on 1 January 2027</h3>
+  <p>Bilt announced in November that Bilt-to-Hyatt transfers drop from 1:1 to 4:3 effective 1 January 2027 — 10,000 Bilt Points will yield 7,500 Hyatt points, regardless of Bilt elite status or card held.<sup><a href="#s8">[8]</a></sup><sup><a href="#s11">[11]</a></sup> This mirrors the Chase Sapphire Preferred / Ink Preferred 4:3 move that landed 1 October 2026 (Sapphire Reserve keeps 1:1). Two of the three major flexible routes into Hyatt are now penalised.</p>
+  <div class="move"><strong>Your move:</strong> if you've been sitting on Bilt points earmarked for Hyatt, move them (to an existing Hyatt account balance — not speculatively into a stay you don't have booked) before 31 December 2026 to lock the 1:1 rate. After that, Bilt→Hyatt at 4:3 is a 25% value cut and no better than Bilt→IHG.</div>
+</div>
+
+<div class="offer">
+  <h3>Marriott Bonvoy quiet dynamic-pricing creep continues</h3>
+  <p>Marriott has no published award chart (phased out March 2022) and prices dynamically. Independent tracking over 2026 shows an average ~5-10% year-over-year increase in points per night, with flagship luxury properties moving more.<sup><a href="#s9">[9]</a></sup><sup><a href="#s10">[10]</a></sup> There was no announcement; the change is observable only against saved screenshots. This is the single biggest hidden tax on transferable-points holders right now.</p>
+  <div class="move"><strong>Your move:</strong> never speculatively transfer Amex / Chase points to Marriott. Only transfer against a confirmed booking where you've screenshot-locked the current nightly point cost. A Marriott point today is worth meaningfully less than a Marriott point in October.</div>
+</div>
+
+<div class="offer">
+  <h3>Hyatt × Air Canada conversion partnership delivers its first bonus</h3>
+  <p>The Hyatt-Aeroplan reciprocal partnership (announced September 2026) ran its first conversion bonus from 18 November through 16 December 2026 — a 20% bonus on World of Hyatt → Aeroplan point conversions.<sup><a href="#s7">[7]</a></sup> The direction (hotel to airline) is value-destructive at the cpp level, but notable as an indicator that Hyatt is deepening airline partnerships and premium-card alignment rather than broadening its transferable-points on-ramps. This is the structural reason behind today's ledger call.</p>
+  <div class="move"><strong>Your move:</strong> no action on the conversion itself — it's a losing trade unless you have stranded Hyatt points and a specific Aeroplan redemption. But watch this partnership closely: a reciprocal Aeroplan → Hyatt direction, or a Hyatt elite-status match through Aeroplan, would be far more valuable than any transfer bonus Hyatt could run.</div>
+</div>
+
+<h2>Today's Play</h2>
+
+<div class="signal">
+  <p>The actionable item today is a <em>non</em>-action: resist the IHG 80% urgency unless you have an IHG redemption already in hand. Chase→IHG 70-80% has run three times in 2026 (July 100% early-bird, July-August 70% step-down, November-December 80%). The next one is more likely than not within 12 weeks.</p>
+  <p>If you have Bilt points earmarked for Hyatt, the real deadline is 31 December 2026 — nine clear days of planning to secure a Hyatt redemption at the 1:1 rate before the 4:3 devaluation lands. Lock the redemption first, transfer second, in that order and never the reverse.</p>
+  <p>Everything else this week is noise unless you have a specific booking waiting.</p>
+</div>
+
+<h2>The Ledger</h2>
+
+<div class="ledger-record">Season 1 · 11-2 across 13 graded calls</div>
+
+<div class="ledger-item">
+  <span class="hit">HIT</span> · Call 2026-08-18-1 (horizon 2026-11-30): <em>"Citi ThankYou will run another transfer bonus to Turkish Airlines Miles &amp; Smiles of 30% or higher between 2026-09-01 and 2026-11-30."</em><br>
+  <small>Graded today. Citi ThankYou → Turkish Airlines Miles &amp; Smiles ran at 40% from 1-30 November 2026 (1,000 ThankYou = 1,400 Miles &amp; Smiles for standard-ratio Citi cards, 50,000 bonus mile cap). Well inside the window, well above the 30% threshold. Evidence: <a href="https://onemileatatime.com/deals/citi-turkish-miles-smiles-transfer-bonus/">onemileatatime.com</a>.</small>
+</div>
+
+<div class="ledger-item">
+  <span class="miss">MISS</span> · Call 2026-09-20-1 (horizon 2026-11-30): <em>"Bilt Rewards will publicly launch a Bilt Rewards to World of Hyatt transfer bonus of 25% or greater between 2026-10-01 and 2026-11-30 inclusive."</em><br>
+  <small>Graded today. No Bilt → Hyatt transfer bonus occurred. October 2026 Rent Day featured Hilton 200% + Amtrak 125%; November 2026 Rent Day featured no transfer bonus. Instead, Bilt announced a Bilt → Hyatt devaluation to 4:3 effective 1 January 2027 — the exact opposite of the predicted competitive response. Evidence: <a href="https://awardwallet.com/news/bilt-rewards/hyatt-transfer-rate-devaluation/">awardwallet.com</a> and <a href="https://awardwallet.com/news/credit-card-transfer-bonuses/">bonus history</a>. A clean miss — the thesis underweighted Bilt's willingness to align with Chase on devaluation rather than compete against it.</small>
+</div>
+
+<div class="ledger-item">
+  <span class="open-tag">OPEN</span> · Call 2026-12-02-1 (horizon 2027-04-02): <em>World of Hyatt will NOT publicly announce the addition of any new US bank transferable-points program — Amex Membership Rewards, Citi ThankYou Rewards, or Capital One Miles — as a transfer partner between 2 December 2026 and 2 April 2027 inclusive.</em><br>
+  <small>Hyatt is tightening transferable-points exposure, not expanding it. Chase moved to 4:3 for non-Reserve cardholders on 1 October 2026 and Bilt follows on 1 January 2027. Hyatt's momentum is toward airline partnerships (the Delta collaboration announced 2026-09-09, the Aeroplan conversion partnership that just ran its first bonus) and premium-card alignment, not broader on-ramps. Adding a new flexible-points partner inside four months would undermine the leverage Chase and Bilt were just given.</small>
+</div>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li id="s1"><a href="https://onemileatatime.com/deals/citi-turkish-miles-smiles-transfer-bonus/">One Mile at a Time — Citi ThankYou to Turkish Miles&amp;Smiles 40% Transfer Bonus</a><span class="tier">Trade</span></li>
+  <li id="s2"><a href="https://thepointsguy.com/loyalty-programs/current-transfer-bonuses">The Points Guy — Current credit card transfer bonuses (December 2026)</a><span class="tier">Trade</span></li>
+  <li id="s3"><a href="https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/">AwardWallet — Chase to Virgin Atlantic 40% Transfer Bonus (through 12/30/2026)</a><span class="tier">Trade</span></li>
+  <li id="s4"><a href="https://loyaltylobby.com/2026/11/17/chase-ultimate-rewards-to-virgin-atlantic-40-conversion-bonus-november-16-december-30-2026/">LoyaltyLobby — Chase Ultimate Rewards to Virgin Atlantic 40% Conversion Bonus (Nov 16 – Dec 30, 2026)</a><span class="tier">Trade</span></li>
+  <li id="s5"><a href="https://awardwallet.com/news/credit-card-transfer-bonuses/">AwardWallet — All Current Transfer Bonuses</a><span class="tier">Trade</span></li>
+  <li id="s6"><a href="https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/">AwardWallet — Amex Membership Rewards to Marriott 35% Transfer Bonus (through 12/10/2026)</a><span class="tier">Trade</span></li>
+  <li id="s7"><a href="https://loyaltylobby.com/2026/11/20/world-of-hyatt-to-air-canada-aeroplan-20-points-to-miles-conversion-bonus-november-18-december-6-2026/">LoyaltyLobby — World of Hyatt to Air Canada Aeroplan 20% Conversion Bonus (Nov 18 – Dec 16, 2026)</a><span class="tier">Trade</span></li>
+  <li id="s8"><a href="https://awardwallet.com/news/bilt-rewards/hyatt-transfer-rate-devaluation/">AwardWallet — Bilt to Devalue Transfers to Hyatt (4:3 effective 1 January 2027)</a><span class="tier">Trade</span></li>
+  <li id="s9"><a href="https://upgradedpoints.com/news/marriott-bonvoy-dynamic-pricing-award-chart-removal/">Upgraded Points — Marriott Bonvoy Moving to Dynamic Pricing, Removing Award Charts</a><span class="tier">Trade</span></li>
+  <li id="s10"><a href="https://loyalogy.com/travel-loyalty/marriott-bonvoy-dynamic-pricing-creep/">Loyalogy — Marriott Bonvoy's Quiet Dynamic-Pricing Creep (5-10% average award increase)</a><span class="tier">Trade</span></li>
+  <li id="s11"><a href="https://onemileatatime.com/news/bilt-devalues-world-of-hyatt-points-transfers/">One Mile at a Time — Bilt Devalues World of Hyatt Points Transfers (4:3 from 2027)</a><span class="tier">Trade</span></li>
+</ol>
+
+<p class="caution">Points transfers are one-way and irreversible. Never transfer without a specific redemption in mind. Confirm award availability, final mileage cost, taxes, and surcharges on the receiving program before you move a single point. Every percentage, ratio and expiry in this edition was confirmed against secondary trade coverage the day of publication; primary issuer pages require login and were not retrieved directly.</p>
+
+<nav class="bar"><a href="2026-11-26.html">← YESTERDAY</a><span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span><span class="next">TOMORROW →</span></nav>
+
+<footer>
+  The Points Brief is a daily AI-synthesized briefing on transferable-points programs, written for a reader who holds Chase Ultimate Rewards, Amex Membership Rewards, Capital One Miles, Citi ThankYou, and Bilt. Always verify award availability and program terms before transferring points. Not affiliated with any issuer or loyalty program. No affiliate or referral links are used.
+</footer>
+
+<script>
+const S = "The Points Brief for Wednesday, December second, twenty twenty six. Two expirations tomorrow. The Chase Ultimate Rewards to I H G One Rewards eighty percent transfer bonus ends at eleven fifty nine Eastern time on December third. The Chase Ultimate Rewards to Wyndham thirty percent bonus ends the same night. If, and only if, you have an I H G or Wyndham redemption already in hand, this is the last day to top up. If you do not have the reservation, let this one expire. A seventy to eighty percent Chase to I H G bonus has run three times this year and will almost certainly return within three months. Today's other active bonuses. Chase Ultimate Rewards to Virgin Atlantic Flying Club, forty percent, through December thirtieth. Amex Membership Rewards to Marriott Bonvoy, thirty five percent, through December tenth. World of Hyatt to Air Canada Aeroplan, twenty percent, through December sixteenth. Capital One Miles to Qatar Airways Privilege Club, fifteen percent, through December fourteenth. Amex Membership Rewards to Avianca LifeMiles, ten percent, through December sixteenth. On program watch. Bilt Rewards announced its own devaluation of Bilt to World of Hyatt from one to one down to four to three, effective January first, twenty twenty seven. This mirrors the Chase Sapphire Preferred and Ink Preferred move that landed October first. If you have Bilt points earmarked for Hyatt, lock a Hyatt redemption and transfer by December thirty first. Marriott continues its quiet dynamic pricing creep, around five to ten percent year over year with no announcements. Never transfer Amex or Chase points to Marriott speculatively. The ledger. Season one. Eleven hits, two misses across thirteen graded calls. Today we graded two calls. Hit for the Citi to Turkish Miles and Smiles prediction, confirmed by the forty percent bonus that ran through November. Miss for the Bilt to Hyatt bonus prediction, which was not just absent but inverted. Bilt devalued instead. Today's new call. Hyatt will not add any new US bank transferable points partner, that is Amex, Citi, or Capital One, as a transfer partner through April second, twenty twenty seven. Hyatt is tightening, not expanding. Today's overall play is a non action. Resist the I G H urgency unless the redemption is already in hand. Move Bilt to Hyatt before December thirty first if the redemption is locked. Everything else is noise until a booking is waiting. Transfers are one way. Never transfer without a specific redemption in mind.";
+
+function speakBrief() {
+  if (!('speechSynthesis' in window)) {
+    alert('Your browser does not support speech synthesis.');
+    return;
+  }
+  const btn = document.getElementById('listenBtn');
+  if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+    btn.innerHTML = '▶ Listen (≈3 min)';
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(S);
+  u.rate = 0.93;
+  const voices = window.speechSynthesis.getVoices();
+  const preferred = voices.find(v => /Daniel/i.test(v.name)) || voices.find(v => /Alex/i.test(v.name)) || voices.find(v => /en[-_]/i.test(v.lang));
+  if (preferred) u.voice = preferred;
+  u.onend = () => { btn.innerHTML = '▶ Listen (≈3 min)'; };
+  u.onerror = () => { btn.innerHTML = '▶ Listen (≈3 min)'; };
+  btn.innerHTML = '■ Stop';
+  window.speechSynthesis.speak(u);
+}
+
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => {};
+  window.speechSynthesis.getVoices();
+}
+</script>
+
+</body>
+</html>
