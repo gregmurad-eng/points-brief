@@ -46,10 +46,10 @@
       "basis": "Citi's current Turkish 40% bonus (ending 2026-08-31) is the third Citi\u2192Turkish promo of 2026; the program has a clear quarterly cadence. Turkish devalued domestic Star Alliance awards in December 2025 but LEFT the region-to-region chart alone \u2014 partner business class North America\u2192Europe still starts at 65,000 miles, which remains one of the strongest sweet spots reachable via a US bank transfer. Citi has commercial incentive to keep pushing this partner because it is the largest single reason to hold Strata Premier for a value-focused points user. A 12-week silence would break a well-established pattern.",
       "horizon": "2026-11-30",
       "test": "GRADE HIT if any Citi ThankYou \u2192 Turkish Airlines Miles & Smiles transfer bonus of 30% or greater is publicly offered at any point between 2026-09-01 and 2026-11-30 inclusive, evidenced by Citi's transfer page, Turkish's promo page, or a Tier 1/Tier 2 confirmation. GRADE MISS if no such bonus is offered in that window.",
-      "status": "OPEN",
-      "graded_on": null,
-      "verdict": null,
-      "evidence": null
+      "status": "GRADED",
+      "graded_on": "2026-12-02",
+      "verdict": "HIT",
+      "evidence": "Citi ThankYou to Turkish Airlines Miles&Smiles 40% transfer bonus was publicly offered November 1-30, 2026 (1,000 ThankYou = 1,400 Miles&Smiles for standard-ratio Citi cards; 50,000 bonus mile cap). This falls inside the 2026-09-01 to 2026-11-30 window and exceeds the 30% threshold. Confirmed: https://onemileatatime.com/deals/citi-turkish-miles-smiles-transfer-bonus/"
     },
     {
       "id": "2026-08-19-1",
@@ -334,10 +334,10 @@
       "basis": "Bilt is one of only two major flexible-points programs with an active World of Hyatt transfer route (the other being Chase); Amex, Citi, and Capital One do not transfer to Hyatt at all. October 1 is the exact day Chase's Sapphire Preferred and Ink Preferred cardholders lose their 1:1 rate to Hyatt while Bilt keeps 1:1 on every card. That is a fully-primed competitive asymmetry, and Bilt's monthly Rent Day cadence gives it two dedicated promo slots inside the 60-day window. Bilt has an established pattern of running Rent Day bonuses to differentiated aspirational partners immediately after competitor moves (the September 2026 Virgin Atlantic Rent Day at up to 100% is the current template). A 60-day silence on Bilt's most valuable exclusive-vs-Chase lever during the exact 60 days when Chase is publicly penalising Preferred cardholders on the same partner would waste the marketing moment.",
       "horizon": "2026-11-30",
       "test": "GRADE HIT if any Bilt Rewards to World of Hyatt transfer bonus of 25% or greater is publicly offered at any point between 2026-10-01 and 2026-11-30 inclusive, evidenced by Bilt's own transfer page, a Hyatt promo page, or a Tier 1/Tier 2 confirmation. GRADE MISS if no such bonus is offered from Bilt to World of Hyatt in that window.",
-      "status": "OPEN",
-      "graded_on": null,
-      "verdict": null,
-      "evidence": null
+      "status": "GRADED",
+      "graded_on": "2026-12-02",
+      "verdict": "MISS",
+      "evidence": "No Bilt Rewards to World of Hyatt transfer bonus was publicly offered at any point between 2026-10-01 and 2026-11-30 inclusive. October 2026 Rent Day featured a Hilton 200% bonus and an Amtrak 125% bonus; November 2026 Rent Day featured no transfer bonus. Bilt subsequently announced a Bilt to Hyatt devaluation to 4:3 effective 2027-01-01 instead. Confirmed via comprehensive bonus history: https://awardwallet.com/news/credit-card-transfer-bonuses/ and https://awardwallet.com/news/bilt-rewards/hyatt-transfer-rate-devaluation/"
     },
     {
       "id": "2026-09-21-1",
@@ -730,6 +730,18 @@
       "basis": "Cathay announced on 2026-11-25 that it will raise Asia Miles rates on partner-airline redemptions by up to 20 percent from 2027-01-05 and will eliminate Companion Ticket Awards on the same date. Programs about to devalue do not typically sweeten transfer-in offers on the same side of the chart they are raising; doing so advertises a rate hike while funding inflow of the very liability the hike is designed to curb, and historically creates poor public-relations optics. Separately, Citi to Cathay transfer bonuses in 2026 have never cleared 15 percent, with 10 percent being the recent norm; the most recent Citi to Cathay promotion expired 2026-11-14 at exactly 10 percent. A 15-percent-or-greater bonus in the three months following a published devaluation would therefore require a break from both Cathay posture and Citi cadence simultaneously.",
       "horizon": "2027-02-28",
       "test": "GRADE HIT if no Citi ThankYou Rewards to Cathay Pacific Asia Miles transfer bonus of 15 percent or greater is publicly offered or active to US cardholders at any point between 2026-11-26 and 2027-02-28 inclusive, evidenced by Citi's own transfer page, a Cathay Pacific promo page, or Tier 1 or Tier 2 confirmation. GRADE MISS if any Citi to Cathay transfer bonus of 15 percent or greater is announced or live during that window. Citi to Cathay bonuses below 15 percent do NOT trigger a MISS. Bonuses from other issuers (Chase, Amex, Capital One, Bilt) to Cathay do NOT trigger a MISS.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
+    },
+    {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "call": "World of Hyatt will NOT publicly announce the addition of any new US bank transferable-points program (Amex Membership Rewards, Citi ThankYou Rewards, or Capital One Miles) as a transfer partner between 2026-12-02 and 2027-04-02 inclusive.",
+      "basis": "Hyatt is tightening its transferable-points exposure, not expanding it. The Chase Ultimate Rewards to Hyatt 4:3 devaluation for non-Reserve cardholders landed 2026-10-01, and Bilt announced its own matching Bilt to Hyatt 4:3 devaluation effective 2027-01-01 (confirmed at awardwallet.com/news/bilt-rewards/hyatt-transfer-rate-devaluation/ and onemileatatime.com/news/bilt-devalues-world-of-hyatt-points-transfers/). Adding Amex, Citi, or Capital One as a new transfer partner inside a 4-month window would reverse that direction and undermine the leverage Chase and Bilt are being given. Hyatt also launched a Delta co-brand collaboration (announced 2026-09-09), further signalling Hyatt is prioritising airline partnerships and premium-card alignment over broad transferable-points liquidity.",
+      "horizon": "2027-04-02",
+      "test": "GRADE HIT if no Hyatt press release, no Amex/Citi/Capital One transfer-partner page, and no Tier 1 or Tier 2 confirmation shows the addition of Amex Membership Rewards, Citi ThankYou Rewards, or Capital One Miles as a new World of Hyatt transfer partner between 2026-12-02 and 2027-04-02 inclusive. GRADE MISS if any such addition is publicly announced during that window.",
       "status": "OPEN",
       "graded_on": null,
       "verdict": null,
