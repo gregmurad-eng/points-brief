@@ -746,6 +746,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "call": "After the current Chase Ultimate Rewards to Wyndham Rewards 30% transfer bonus ends 2026-12-03, Chase will NOT publicly run another Chase Ultimate Rewards to Wyndham Rewards transfer bonus of 25% or greater between 2026-12-04 and 2027-02-28 inclusive.",
+      "basis": "Chase to Wyndham bonuses have historically run roughly once or twice per year with 4 to 6 month cool-off gaps after a top-of-range promo. Chase has been unusually aggressive on hotel bonuses this quarter (IHG 80% ending tonight, Marriott 70% in October, Wyndham 30% ending tonight), but each hotel partner has still had a cool-off period after its top promo before returning, and Wyndham has rarely offered more than one 25%+ Chase bonus in a quarter.",
+      "horizon": "2027-02-28",
+      "test": "GRADE HIT if no Chase Ultimate Rewards to Wyndham Rewards transfer bonus of 25% or greater is publicly offered or active to US cardholders between 2026-12-04 and 2027-02-28 inclusive. GRADE MISS if any such bonus (>=25%) is announced or live during that window. Chase to Wyndham bonuses below 25% do NOT trigger a MISS.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
