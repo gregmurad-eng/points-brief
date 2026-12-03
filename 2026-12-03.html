@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Points Brief · December 3, 2026</title>
+<style>
+  :root {
+    --bg: #080c14;
+    --accent: #c9a84c;
+    --text: #d8d0b4;
+    --muted: #8a8266;
+    --red: #c97a6b;
+    --panel: #10161f;
+    --border: #1f2733;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Georgia, "Times New Roman", serif; }
+  body { line-height: 1.55; font-size: 17px; }
+  .wrap { max-width: 740px; margin: 0 auto; padding: 24px 22px 60px; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: 0.02em; color: var(--accent); font-weight: 400; }
+  .tagline { color: var(--muted); font-style: italic; margin: 0 0 4px; font-size: 15px; }
+  .dateline { color: var(--muted); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 18px; }
+  h2 { font-size: 22px; margin: 36px 0 10px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; font-weight: 400; letter-spacing: 0.02em; }
+  h3 { font-size: 18px; margin: 20px 0 6px; color: var(--text); font-weight: 400; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 0 0 20px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; min-height: 44px; }
+  .bar a, .bar .next { padding: 10px 6px; display: inline-block; min-height: 44px; line-height: 24px; white-space: nowrap; text-decoration: none; }
+  .bar a { color: var(--accent); }
+  .nav-mid { display: inline-flex; flex-wrap: wrap; gap: 0 18px; align-items: center; }
+  .nav-mid a { margin: 0 9px; }
+  .next { color: var(--muted); cursor: default; }
+  .urgent { border: 2px solid var(--accent); background: rgba(201,168,76,0.08); padding: 14px 16px; border-radius: 4px; margin: 0 0 24px; }
+  .urgent strong { color: var(--accent); display: block; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 6px; }
+  .urgent-body { font-size: 16px; line-height: 1.5; }
+  .listen-wrap { margin: 0 0 24px; }
+  #listen { background: var(--panel); color: var(--accent); border: 1px solid var(--accent); padding: 12px 18px; font-family: inherit; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; border-radius: 3px; min-height: 48px; }
+  #listen:hover { background: rgba(201,168,76,0.12); }
+  .offer { border-left: 3px solid var(--border); padding: 2px 0 2px 14px; margin: 18px 0; }
+  .offer.urgentoffer { border-left-color: var(--accent); }
+  .pct { color: var(--accent); font-weight: bold; }
+  .meta { color: var(--muted); font-size: 14px; margin: 2px 0 10px; }
+  .move { color: var(--accent); font-style: italic; margin: 10px 0 0; border-top: 1px dashed var(--border); padding-top: 8px; }
+  .move::before { content: "Your move: "; font-weight: bold; font-style: normal; }
+  .signal { background: var(--panel); border: 1px solid var(--accent); padding: 16px 18px; border-radius: 4px; margin: 10px 0; }
+  .signal h3 { color: var(--accent); margin-top: 0; }
+  .ledger-record { font-size: 18px; color: var(--accent); margin: 6px 0 16px; }
+  .ledger-call { background: var(--panel); border: 1px solid var(--border); padding: 12px 14px; margin: 10px 0; border-radius: 3px; }
+  .ledger-call .tag { display: inline-block; padding: 2px 8px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; border-radius: 2px; margin-right: 8px; }
+  .tag.open { background: #2a2a2a; color: #cfcfcf; }
+  .tag.hit { background: #2a2416; color: var(--accent); }
+  .tag.miss { background: #2a1818; color: var(--red); }
+  .tag.unsettled { background: #262626; color: #aaa; }
+  .ledger-call .horizon { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  sup a { color: var(--accent); text-decoration: none; padding: 6px 4px; margin: -6px -4px; display: inline-block; }
+  ol.sources { padding-left: 22px; }
+  ol.sources li { margin: 6px 0; font-size: 15px; }
+  ol.sources .tier { color: var(--muted); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-left: 6px; }
+  .caution { color: var(--muted); font-style: italic; font-size: 14px; border-top: 1px solid var(--border); padding-top: 14px; margin-top: 22px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding-top: 14px; }
+  @media (max-width: 480px) {
+    .wrap { padding: 16px 14px 60px; }
+    body { font-size: 17px; }
+    h1 { font-size: 26px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 17px; }
+    .bar { gap: 8px 10px; }
+    .bar a, .bar .next { padding: 12px 8px; min-height: 44px; font-size: 16px; }
+    .nav-mid { gap: 0 10px; }
+    .nav-mid a { margin: 0 6px; }
+    .urgent-body { font-size: 16px; }
+    .meta { font-size: 14px; }
+    ol.sources li { font-size: 15px; }
+    .caution { font-size: 14px; }
+    footer { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>The Points Brief</h1>
+<p class="tagline">Travel Points · Maximize every transfer</p>
+<p class="dateline">Thursday, December 3, 2026</p>
+
+<nav class="bar" aria-label="edition navigation">
+  <a href="2026-12-02.html">← YESTERDAY</a>
+  <span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span>
+  <span class="next">TOMORROW →</span>
+</nav>
+
+<div class="urgent" role="alert">
+  <strong>Expiring tonight</strong>
+  <div class="urgent-body">
+    Two Chase Ultimate Rewards hotel bonuses end at 11:59 PM Eastern tonight: <b>Chase → IHG One Rewards at 80%</b> (1,000 UR → 1,800 IHG)<sup><a href="#s1">[1]</a></sup> and <b>Chase → Wyndham Rewards at 30%</b> (1,000 UR → 1,300 Wyndham)<sup><a href="#s2">[2]</a></sup>. Do not transfer speculatively — only if you have a specific award booking already held or confirmed. Transfers are one-way.
+  </div>
+</div>
+
+<div class="listen-wrap">
+  <button id="listen" aria-label="Listen to The Points Brief">▶ Listen · ~3 min</button>
+</div>
+
+<h2>Today's Transfer Bonuses</h2>
+
+<div class="offer urgentoffer">
+<h3>Chase → IHG One Rewards · <span class="pct">80%</span></h3>
+<p class="meta">Expires tonight · 11:59 PM ET · 2026-12-03 · 1,000 UR → 1,800 IHG · 1,000-point minimum<sup><a href="#s1">[1]</a></sup></p>
+<p>The top-end hotel transfer bonus of the season ends in hours. IHG values are modest — most redemptions clear 0.5–0.7¢ per IHG point — but at an 80% bonus the effective Chase UR rate reaches roughly 0.9–1.3¢, which is competitive for aspirational Intercontinental or Vignette Collection stays priced below the award ceiling.<sup><a href="#s3">[3]</a></sup></p>
+<p class="move">transfer only if you have the IHG stay booked or a specific property and date held in cart; even at 80%, speculative transfers into IHG points have historically lost value to award-price creep.</p>
+</div>
+
+<div class="offer urgentoffer">
+<h3>Chase → Wyndham Rewards · <span class="pct">30%</span></h3>
+<p class="meta">Expires tonight · 11:59 PM ET · 2026-12-03 · 1,000 UR → 1,300 Wyndham<sup><a href="#s2">[2]</a></sup></p>
+<p>Wyndham's sweet spot is still the flat 15,000-point Vacasa night (any price) and Caesars Diamond-via-Wyndham-Diamond pathway. At the 30% bonus, a 15K Vacasa night costs ~11,540 UR — a workable rate if the cash equivalent of your rental is above roughly $200.<sup><a href="#s4">[4]</a></sup></p>
+<p class="move">only transfer if you have a Vacasa redemption (or a Caesars status-match play) already scoped; a bare Wyndham balance sitting unused loses value every quarter.</p>
+</div>
+
+<div class="offer">
+<h3>Amex → Marriott Bonvoy · <span class="pct">35%</span></h3>
+<p class="meta">Through 2026-12-10 · 1,000 MR → 1,350 Bonvoy · 1,000-point minimum<sup><a href="#s5">[5]</a></sup><sup><a href="#s6">[6]</a></sup></p>
+<p>Amex MR is worth roughly 2¢/point to most readers via Hyatt, ANA, or Virgin Atlantic transfers; Marriott Bonvoy prices at roughly 0.6¢/point at best. Even at 1:1.35, the math is roughly 0.81¢ per MR into Marriott — materially below the opportunity cost. Frequent Miler reaches the same conclusion.<sup><a href="#s6">[6]</a></sup></p>
+<p class="move">skip unless you need to top up a Bonvoy balance for a specific booking (Ritz-Carlton Reserve, St Regis in a peak band) and the bonus is the only way to reach the award threshold.</p>
+</div>
+
+<div class="offer">
+<h3>Capital One → Qatar Airways Privilege Club (Avios) · <span class="pct">15%</span></h3>
+<p class="meta">Through 2026-12-14 · 1,000 C1 miles → 1,150 Avios<sup><a href="#s7">[7]</a></sup></p>
+<p>Qatar Privilege Club runs on the Avios currency, so Qatar Avios can be moved across to British Airways, Iberia, Aer Lingus, Finnair, or back out. The 15% bonus is modest, but Qatar's own Qsuite award pricing on partner metal (via Qatar's Avios chart) remains the most overlooked long-haul sweet spot.<sup><a href="#s8">[8]</a></sup></p>
+<p class="move">transfer only if you've pulled up an actual Qatar or BA Avios seat on the route you want; Avios sweet spots have been shrinking and one-way transfers lock the balance in a currency you then have to spend.</p>
+</div>
+
+<div class="offer">
+<h3>Amex → Avianca LifeMiles · <span class="pct">10%</span></h3>
+<p class="meta">Through 2026-12-16 · 1,000 MR → 1,100 LifeMiles<sup><a href="#s9">[9]</a></sup></p>
+<p>A small bonus. Avianca LifeMiles still prices some Star Alliance partner premium cabins (United Polaris, Lufthansa F) below United's own charts since United's Nov 15 devaluation,<sup><a href="#s10">[10]</a></sup> which makes LifeMiles more interesting on its own merits — but a 10% bonus does not change that calculation on its own.</p>
+<p class="move">no action on the bonus itself; if a LifeMiles partner redemption was already on your list, this nudges the ratio slightly in your favour but does not warrant a speculative transfer.</p>
+</div>
+
+<div class="offer">
+<h3>Chase → Virgin Atlantic Flying Club · <span class="pct">40%</span></h3>
+<p class="meta">Through 2026-12-30 · 1,000 UR → 1,400 Virgin points · unlimited transfers<sup><a href="#s11">[11]</a></sup></p>
+<p>Top-of-range for this corridor. Virgin Atlantic's Flying Club remains a sweet spot for ANA First and Business (round-the-world fares), Delta One domestic transcons at a flat 25K-30K each way, and Air France/KLM if space loads up. At 40%, ANA F SFO–HND prices around 85,700 Chase UR each way — exceptional.<sup><a href="#s12">[12]</a></sup></p>
+<p class="move">transfer only if you already have ANA or Delta award space held or confirmed at the Virgin-pricing tier; Virgin has been quietly reducing partner inventory and surcharges on Air France/KLM redemptions remain meaningful.</p>
+</div>
+
+<div class="offer">
+<h3>Capital One → Copa Airlines ConnectMiles · <span class="pct">30%</span></h3>
+<p class="meta">Through 2026-12-31 (extended from 12-01) · 1,000 C1 → 975 ConnectMiles<sup><a href="#s13">[13]</a></sup><sup><a href="#s14">[14]</a></sup></p>
+<p>Copa's native transfer ratio from Capital One is 1:0.75, so even with a 30% bonus you end up at 1:0.975 — still under par. ConnectMiles has narrow usefulness for short-haul Latin America flights via Copa and a few Star Alliance partner bookings, but this is not where to park value speculatively.<sup><a href="#s15">[15]</a></sup></p>
+<p class="move">no action for most readers; only consider if you need ConnectMiles for a specific Copa itinerary already priced on copaair.com and your Capital One balance is otherwise idle.</p>
+</div>
+
+<h2>Program Watch</h2>
+
+<h3>United MileagePlus · structural devaluation effective 2026-11-15</h3>
+<p>United raised average saver award prices by roughly 33% on United-operated metal and up to 46% on partner premium-cabin redemptions, and its published MileagePlus award chart is no longer surfaced on united.com — every route now prices dynamically in-session. Trade coverage is uniform that this is a devaluation despite United's "program simplification" framing.<sup><a href="#s10">[10]</a></sup><sup><a href="#s16">[16]</a></sup></p>
+
+<h3>Delta × World of Hyatt · reciprocal earning launched mid-November 2026</h3>
+<p>Members who link accounts at delta.com/WorldOfHyatt can now earn both SkyMiles and World of Hyatt points on eligible travel, and launch-period promos run through early 2027. The partnership was announced 2026-09-09 and went live mid-November.<sup><a href="#s17">[17]</a></sup><sup><a href="#s18">[18]</a></sup></p>
+
+<h3>Marriott Bonvoy · peak/off-peak bands widening, dynamic pricing continues</h3>
+<p>Marriott has not published a category chart since 2022. The 2026 cycle widened the Category 8 peak/off-peak spread to 70K / 120K points — a 50K spread, up from 30K when the bands launched — and the industry consensus is that standard-room award pricing is up roughly 5–10% on average across the Bonvoy portfolio for 2026.<sup><a href="#s19">[19]</a></sup><sup><a href="#s20">[20]</a></sup></p>
+
+<h2>Today's Play</h2>
+
+<div class="signal">
+<h3>If one action tonight: Virgin Atlantic, not IHG</h3>
+<p>The Chase → IHG 80% is louder, but Chase → Virgin Atlantic at 40% is almost certainly the higher-yield transfer in this window — provided you have an ANA or Delta award seat held. IHG points earn 0.5–0.7¢ most of the time; Virgin Atlantic points into ANA First Class earn 5¢+ on the right routing. The Virgin bonus runs through 2026-12-30, so you have time to find space, which the IHG bonus does not permit. The one case where IHG wins: a specific property, peak-priced in cash, already in your cart.</p>
+</div>
+
+<h2>The Ledger</h2>
+
+<p class="ledger-record">Season 1 · 11-2 across 13 graded calls</p>
+
+<p>No calls were due for grading today. One new call added below.</p>
+
+<div class="ledger-call">
+  <span class="tag open">Open</span>
+  <b>2026-12-03-1</b> — After the current Chase Ultimate Rewards to Wyndham Rewards 30% transfer bonus ends 2026-12-03, Chase will NOT publicly run another Chase to Wyndham transfer bonus of 25% or greater between 2026-12-04 and 2027-02-28 inclusive.
+  <div class="horizon">Horizon: 2027-02-28 · Test: any Chase → Wyndham bonus ≥25% publicly offered during the window grades this a MISS.</div>
+</div>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li id="s1"><a href="https://awardwallet.com/news/chase-ultimate-rewards/ihg-transfer-bonus/">AwardWallet — Chase Ultimate Rewards to IHG 80% Transfer Bonus (Dec 3 expiry)</a><span class="tier">trade</span></li>
+  <li id="s2"><a href="https://www.pointscrowd.com/blog/chase-ultimate-rewards-to-wyndham-transfer-bonus/">PointsCrowd — Chase UR to Wyndham 30% through Dec 3</a><span class="tier">trade</span></li>
+  <li id="s3"><a href="https://onemileatatime.com/deals/chase-ihg-transfer-bonus/">One Mile at a Time — 80% Chase→IHG bonus analysis</a><span class="tier">trade</span></li>
+  <li id="s4"><a href="https://frequentmiler.com/wyndham-rewards-vacasa-redemptions/">Frequent Miler — Wyndham Vacasa 15K sweet spot</a><span class="tier">trade</span></li>
+  <li id="s5"><a href="https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/">AwardWallet — Amex MR to Marriott 35% (ends Dec 10)</a><span class="tier">trade</span></li>
+  <li id="s6"><a href="https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/">Frequent Miler — 35% Amex to Marriott analysis (0.78¢/MR)</a><span class="tier">trade</span></li>
+  <li id="s7"><a href="https://www.point.me/insights/current-transfer-bonuses/">point.me — Current Transfer Bonuses, Dec 2026 (Capital One → Qatar 15%)</a><span class="tier">trade</span></li>
+  <li id="s8"><a href="https://thepointsguy.com/guide/qatar-airways-avios-sweet-spots/">The Points Guy — Qatar Avios partner sweet spots</a><span class="tier">trade</span></li>
+  <li id="s9"><a href="https://upgradedpoints.com/news/current-credit-card-transfer-bonuses/">Upgraded Points — December 2026 transfer bonus list (Amex→Avianca 10%)</a><span class="tier">trade</span></li>
+  <li id="s10"><a href="https://www.businesstraveller.com/news/united-mileageplus-changes-2026/">Business Traveller — Reviewing United's MileagePlus Changes for 2026</a><span class="tier">trade</span></li>
+  <li id="s11"><a href="https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/">AwardWallet — Chase UR to Virgin Atlantic 40% through Dec 30</a><span class="tier">trade</span></li>
+  <li id="s12"><a href="https://onemileatatime.com/deals/chase-virgin-atlantic-transfer-bonus/">One Mile at a Time — Chase to Virgin Atlantic 40% analysis</a><span class="tier">trade</span></li>
+  <li id="s13"><a href="https://upgradedpoints.com/news/capital-one-copa-airlines-transfer-bonus/">Upgraded Points — Capital One Extends 30% Copa Bonus to Dec 31</a><span class="tier">trade</span></li>
+  <li id="s14"><a href="https://loyaltylobby.com/2026/12/01/capital-one-copa-connectmiles-points-to-miles-30-conversion-bonus-extended-until-december-31-2026/">Loyalty Lobby — Capital One Copa 30% extension</a><span class="tier">trade</span></li>
+  <li id="s15"><a href="https://awardtravelfinder.com/transfer-bonuses/capital-one-miles">Award Travel Finder — Capital One transfer bonus history and current</a><span class="tier">trade</span></li>
+  <li id="s16"><a href="https://viewfromthewing.com/united-mileageplus-devaluation-2026/">View from the Wing — United MileagePlus Nov 15 devaluation</a><span class="tier">trade</span></li>
+  <li id="s17"><a href="https://newsroom.hyatt.com/DeltaAirLines">Hyatt Newsroom — Hyatt × Delta long-term strategic collaboration (2026-09-09)</a><span class="tier">primary</span></li>
+  <li id="s18"><a href="https://frequentmiler.com/hyatt-delta-partnership-has-launched-reciprocal-earning-new-milestone-rewards-promos-more/">Frequent Miler — Hyatt/Delta partnership has launched</a><span class="tier">trade</span></li>
+  <li id="s19"><a href="https://upgradedpoints.com/news/marriott-bonvoy-dynamic-pricing-award-chart-removal/">Upgraded Points — Marriott Bonvoy dynamic pricing / chart removal</a><span class="tier">trade</span></li>
+  <li id="s20"><a href="https://www.businessclassjournal.com/loyalty/marriott-bonvoy-2026-category-bumps/">Business Class Journal — Marriott Bonvoy 2026 category bumps</a><span class="tier">trade</span></li>
+</ol>
+
+<p class="caution"><b>Caution.</b> Every transfer in this edition is one-way and irreversible. Never move points without a specific redemption in mind, with award space held or confirmed, and the final price checked at the moment of transfer. A bonus is not a reason to transfer; a booked seat is.</p>
+
+<nav class="bar" aria-label="edition navigation (bottom)">
+  <a href="2026-12-02.html">← YESTERDAY</a>
+  <span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span>
+  <span class="next">TOMORROW →</span>
+</nav>
+
+<footer>
+  AI-synthesized digest. Confirm current terms on the program's own page and verify award availability before transferring. This is not financial, tax, or travel advice.
+</footer>
+
+</div>
+
+<script>
+const S = "The Points Brief for Thursday, December third, twenty twenty-six. Two Chase Ultimate Rewards transfer bonuses expire at midnight Eastern tonight: Chase to I-H-G One Rewards at eighty percent, and Chase to Wyndham Rewards at thirty percent. Only transfer if you have a specific award already held, because these transfers are irreversible. For most readers, the louder eighty percent I-H-G bonus is not the highest-yield move. If you have an A-N-A or Delta award seat already found, the Chase to Virgin Atlantic Flying Club forty percent transfer bonus, which runs through December thirtieth, is almost certainly higher value — Virgin Atlantic points into A-N-A First can be worth five cents or more, while I-H-G points top out well under one cent. The other active offers today: Amex Membership Rewards to Marriott Bonvoy at thirty-five percent through December tenth, which still prices out under one cent per Membership Rewards point and should be skipped unless you need to top up for a specific award. Capital One to Qatar Privilege Club Avios at fifteen percent through December fourteenth. Amex to Avianca LifeMiles at ten percent through December sixteenth — a small nudge, not a reason. Capital One to Copa ConnectMiles at thirty percent through December thirty-first — still a lossy ratio and not for speculative transfers. On program watch: United MileagePlus devalued on November fifteenth, with saver awards up an average thirty-three percent on United metal and up to forty-six percent on partner premium cabins. The Hyatt and Delta reciprocal earning partnership launched in mid-November; linked members earn both currencies on eligible travel. Marriott Bonvoy continues its peak-off-peak band widening and dynamic pricing. Today's play: if you only do one thing tonight, prioritize Virgin Atlantic over I-H-G — unless you have a specific I-H-G property already in cart. The season ledger stands at eleven hits, two misses, with one new call opened today on the Chase to Wyndham cool-off. Full edition and sources at The Points Brief.";
+let utt = null;
+let voices = [];
+function pickVoice() {
+  voices = window.speechSynthesis.getVoices() || [];
+  const names = ["Daniel", "Alex"];
+  for (const n of names) {
+    const v = voices.find(v => v.name && v.name.indexOf(n) !== -1 && v.lang && v.lang.indexOf("en") === 0);
+    if (v) return v;
+  }
+  return voices.find(v => v.lang && v.lang.indexOf("en") === 0) || voices[0] || null;
+}
+const btn = document.getElementById("listen");
+btn.addEventListener("click", () => {
+  if (!("speechSynthesis" in window)) { btn.textContent = "Audio not supported"; return; }
+  if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+    btn.textContent = "▶ Listen · ~3 min";
+    return;
+  }
+  utt = new SpeechSynthesisUtterance(S);
+  const v = pickVoice();
+  if (v) utt.voice = v;
+  utt.rate = 0.93;
+  utt.pitch = 1.0;
+  utt.onend = () => { btn.textContent = "▶ Listen · ~3 min"; };
+  utt.onerror = () => { btn.textContent = "▶ Listen · ~3 min"; };
+  window.speechSynthesis.speak(utt);
+  btn.textContent = "■ Stop";
+});
+if ("speechSynthesis" in window) { window.speechSynthesis.onvoiceschanged = pickVoice; pickVoice(); }
+</script>
+
+</body>
+</html>
