@@ -758,6 +758,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-04-1",
+      "date": "2026-12-04",
+      "call": "After the current Capital One Miles to Qatar Airways Privilege Club 15% transfer bonus (ends 2026-12-14; Capital One's first-ever Qatar promotion) expires, Capital One will NOT publicly launch another Capital One Miles to Qatar Airways Privilege Club transfer bonus of any percentage greater than zero between 2026-12-15 and 2027-03-15 inclusive.",
+      "basis": "The current promo is explicitly Capital One's first-ever Qatar bonus. Capital One's revealed pattern with newly-added transfer partners (Accor, Choice, Wyndham, Copa) is a launch-bonus followed by a multi-month quiet period before a second bonus appears, typically 4-6 months. Capital One's Q4 2026 points-push is already carrying Copa (through 12/31) and the base 1:1 Avios ratio. Adding a second Qatar promo inside 90 days would break the partner-rollout cadence.",
+      "horizon": "2027-03-15",
+      "test": "GRADE HIT if no Capital One Miles to Qatar Airways Privilege Club transfer bonus of any percentage greater than zero is publicly offered or active to US cardholders between 2026-12-15 and 2027-03-15 inclusive, evidenced by Capital Ones own transfer page, Qatars promo page, or Tier 1 or Tier 2 confirmation. GRADE MISS if any such bonus (>0%) is announced or live during that window.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
