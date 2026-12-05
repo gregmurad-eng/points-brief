@@ -770,6 +770,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "call": "After the current Amex Membership Rewards to Avianca LifeMiles 10% transfer bonus expires 2026-12-16, Amex will NOT publicly launch another Amex Membership Rewards to Avianca LifeMiles transfer bonus of any percentage greater than zero between 2026-12-17 and 2027-02-28 inclusive.",
+      "basis": "Amex-to-Avianca bonuses have historically run with multi-month gaps between campaigns, not back-to-back promos. The current 10% is a modest smoothing bonus into the holiday period; Amex typically cools off Avianca for 8-14 weeks after a LifeMiles promo before another appears. A 10% bonus is already the floor Amex runs on this partner - stacking a follow-on inside 10 weeks would break the established 2024-2026 cadence.",
+      "horizon": "2027-02-28",
+      "test": "GRADE HIT if no Amex Membership Rewards to Avianca LifeMiles transfer bonus of any percentage greater than zero is publicly offered or active to US cardholders at any point between 2026-12-17 and 2027-02-28 inclusive, evidenced by Amex transfer page, Avianca promo page, or Tier 1/Tier 2 confirmation. GRADE MISS if any such bonus (>0%) is announced or live during that window.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
