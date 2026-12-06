@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Points Brief · December 6, 2026</title>
+<style>
+  :root { --bg:#080c14; --acc:#c9a84c; --txt:#d8d0b4; --muted:#8a8470; --red:#c45b5b; }
+  html,body { background:var(--bg); color:var(--txt); font-family:Georgia,serif; margin:0; padding:0; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 24px 64px; }
+  h1 { font-size:34px; letter-spacing:.5px; margin:0 0 4px; color:var(--acc); font-weight:normal; }
+  .tag { color:var(--muted); font-size:14px; font-style:italic; margin:0 0 6px; }
+  .today { color:var(--txt); font-size:16px; margin:0 0 28px; }
+  h2 { color:var(--acc); font-size:22px; border-bottom:1px solid #2a2418; padding-bottom:6px; margin:36px 0 18px; font-weight:normal; letter-spacing:.3px; }
+  h3 { color:var(--txt); font-size:18px; margin:22px 0 6px; font-weight:bold; }
+  p { line-height:1.65; font-size:17px; margin:10px 0; }
+  a { color:var(--acc); text-decoration:none; border-bottom:1px dotted var(--acc); }
+  a:hover { color:#eac773; }
+  sup a.cite { font-size:12px; border:none; margin-left:2px; padding:6px 4px; margin:-6px -4px; display:inline-block; color:var(--acc); }
+  .bar { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center; border-top:1px solid #2a2418; border-bottom:1px solid #2a2418; padding:12px 0; margin:16px 0 20px; font-size:14px; }
+  .bar a { border:none; white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; padding:0 2px; }
+  .bar .next { color:var(--muted); white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; }
+  .nav-mid a { color:var(--acc); margin:0 9px; }
+  .urgent { border:2px solid var(--acc); background:#15110a; padding:14px 18px; margin:18px 0 24px; border-radius:2px; }
+  .urgent strong { color:var(--acc); letter-spacing:.3px; }
+  .signal { background:#13100a; border-left:3px solid var(--acc); padding:14px 18px; margin:16px 0; }
+  .yourmove { color:var(--acc); font-style:italic; margin-top:10px; display:block; }
+  .meta { color:var(--muted); font-size:14px; margin:4px 0 8px; }
+  .listen { background:transparent; color:var(--acc); border:1px solid var(--acc); padding:10px 18px; cursor:pointer; font-family:inherit; font-size:14px; letter-spacing:.5px; min-height:44px; }
+  .listen:hover { background:var(--acc); color:var(--bg); }
+  .caution { border-top:1px dashed #2a2418; border-bottom:1px dashed #2a2418; padding:10px 0; color:var(--muted); font-style:italic; font-size:15px; margin:20px 0; }
+  ol.srcs { padding-left:22px; font-size:14px; line-height:1.7; color:var(--muted); }
+  ol.srcs li { margin:6px 0; }
+  ol.srcs a { font-size:14px; }
+  .pill { display:inline-block; font-size:11px; padding:1px 7px; border-radius:10px; background:#1f1a0f; color:var(--acc); margin-left:4px; letter-spacing:.5px; text-transform:uppercase; }
+  .hit { color:var(--acc); font-weight:bold; }
+  .miss { color:var(--red); font-weight:bold; }
+  .unsettled { color:var(--muted); font-weight:bold; }
+  .open { color:var(--muted); letter-spacing:.3px; }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid #2a2418; color:var(--muted); font-size:13px; line-height:1.6; }
+  @media (max-width: 480px) {
+    .wrap { padding:20px 16px 48px; }
+    h1 { font-size:26px; }
+    h2 { font-size:19px; }
+    h3 { font-size:17px; }
+    p { font-size:16px; }
+    .bar { font-size:15px; gap:12px 16px; }
+    .bar a, .bar .next { min-height:44px; }
+    .nav-mid a { margin:0 8px; }
+    .urgent { font-size:16px; padding:12px 14px; }
+    .listen { font-size:15px; }
+    ol.srcs { font-size:15px; }
+    ol.srcs a { font-size:15px; }
+    sup a.cite { font-size:14px; }
+    .meta { font-size:15px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>The Points Brief</h1>
+  <p class="tag">Travel Points · Maximize every transfer</p>
+  <p class="today">Sunday, December 6, 2026</p>
+
+  <nav class="bar">
+    <a href="2026-12-05.html">&larr; YESTERDAY</a>
+    <span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span>
+    <span class="next">TOMORROW &rarr;</span>
+  </nav>
+
+  <div class="urgent">
+    <strong>EXPIRES IN 4 DAYS:</strong> Amex Membership Rewards &rarr; Marriott Bonvoy 35% transfer bonus closes 11:59 pm MST on <strong>December 10, 2026</strong><sup><a class="cite" href="#s1">[1]</a></sup>. Transfer only with a specific Marriott redemption locked in — this is one-way.
+  </div>
+
+  <p>
+    <button class="listen" id="listenBtn" onclick="speak()">&#9654; LISTEN · 3 MIN</button>
+  </p>
+
+  <h2>Today's Transfer Bonuses</h2>
+
+  <h3>Amex Membership Rewards &rarr; Marriott Bonvoy — 35%</h3>
+  <p class="meta">Ratio 1,000 : 1,350 · Ends Dec 10, 2026 · Min 1,000 pts, max 999,000 per transfer<sup><a class="cite" href="#s1">[1]</a></sup></p>
+  <p>
+    Four days left on the second Amex &rarr; Marriott 35% run of 2026<sup><a class="cite" href="#s2">[2]</a></sup>. Amex Marriott bonuses have historically landed twice a year; the base ratio is 1:1, so 35% is above-average but not best-ever (Amex has run 40% in the past). The destination economics are the usual Marriott caveat — Bonvoy's dynamic chart means the "350 free points per 1,000" is only valuable against a specific award. If you're sitting on MR points without a Marriott booking in hand, this bonus is not a reason to move them.
+  </p>
+  <p class="yourmove"><strong>Your move:</strong> transfer only if you have a Marriott reservation on hold that specifically prices better in points than cash this week. Otherwise skip — Marriott dynamic pricing can eat the 35% gain between transfer and booking.</p>
+
+  <h3>Amex Membership Rewards &rarr; Avianca LifeMiles — 10%</h3>
+  <p class="meta">Ratio 1,000 : 1,100 · Ends Dec 16, 2026 · Min 1,000 pts, max 750,000 pts total<sup><a class="cite" href="#s3">[3]</a></sup></p>
+  <p>
+    A modest offer — Amex has twice run 15% to LifeMiles in 2026, and Citi recently ran 25%<sup><a class="cite" href="#s3">[3]</a></sup>. The real play with LifeMiles is still Star Alliance intra-Europe short-hauls (as low as 7,500 miles one-way) and the United business-class sweet spots that just got worse on United's own metal (85K miles between the contiguous US and Europe as of December 4<sup><a class="cite" href="#s4">[4]</a></sup>), which now makes LifeMiles' 63K–75K Star Alliance business-class pricing to Europe comparatively better.
+  </p>
+  <p class="yourmove"><strong>Your move:</strong> transfer only if you've already priced an award on aeroplan.com or lifemiles.com and the 10% bonus is what makes it cover the redemption. Don't speculate — LifeMiles award availability is thinner than its chart suggests.</p>
+
+  <h3>Capital One Miles &rarr; Qatar Airways Privilege Club — 15%</h3>
+  <p class="meta">Ratio 1,000 : 1,150 (1,000-pt min, 1,000-pt increments) · Ends Dec 14, 2026<sup><a class="cite" href="#s5">[5]</a></sup></p>
+  <p>
+    Capital One's first-ever Qatar Privilege Club bonus since adding the partnership in September 2025<sup><a class="cite" href="#s5">[5]</a></sup>. Privilege Club runs Avios, which can then be moved freely between British Airways, Iberia, Aer Lingus, and Qatar — useful for Oneworld short-hauls and the occasional Qsuite sweet spot. A 15% bonus is on the low end but notable because it's the launch bonus and the next one may not come for months.
+  </p>
+  <p class="yourmove"><strong>Your move:</strong> if you were already planning to use Avios on an off-peak British Airways short-haul or a Qatar intra-Asia route, this stacks. If you don't fly Oneworld, don't let this be your first transfer — base Capital One &rarr; Avios programs sit at 1:1.</p>
+
+  <h3>Chase Ultimate Rewards &rarr; Virgin Atlantic Flying Club — 40%</h3>
+  <p class="meta">Ratio 1,000 : 1,400 · Ends 11:59 pm ET, Dec 30, 2026<sup><a class="cite" href="#s6">[6]</a></sup></p>
+  <p>
+    The strongest live bonus on the board, and consistent with the Chase &rarr; Virgin pattern that's run four times in 2026<sup><a class="cite" href="#s6">[6]</a></sup>. Virgin Flying Club remains the standout sweet spot for ANA First Class (110K–125K miles round-trip to Japan) and a few Delta-operated routes. Known gotchas: Virgin passes through fuel surcharges on partner awards, ANA availability is scarce and usually requires calling in, and the Delta partnership has gotten less generous twice in 2026.
+  </p>
+  <p class="yourmove"><strong>Your move:</strong> transfer only if you've confirmed ANA or specific partner award space with Virgin's phone agents — never transfer to Virgin on spec. If the award exists, 40% stacks with already-strong sweet spots to make this the best points play in the market right now.</p>
+
+  <h3>Capital One Miles &rarr; Copa Airlines ConnectMiles — 30%</h3>
+  <p class="meta">Ratio 1,000 : 975 (vs. base 2:1.5 / 1,000 : 750) · Ends Dec 31, 2026 (extended once from Dec 1)<sup><a class="cite" href="#s7">[7]</a></sup></p>
+  <p>
+    Despite the eye-catching 30%, the math still pencils to under 1:1 because Copa's base transfer ratio from Capital One is 2:1.5<sup><a class="cite" href="#s7">[7]</a></sup>. ConnectMiles is a Star Alliance program with some genuine sweet spots — short-haul US to Central America and Latin America can come in under 20K miles one-way — but ConnectMiles has no change/cancel fee for status members and the online booking tool has been flaky all year.
+  </p>
+  <p class="yourmove"><strong>Your move:</strong> treat the 30% bonus as "what makes this not-terrible", not "a reason to transfer". Only move Capital One miles here against a specific Copa or Star Alliance short-haul award you've already pulled up on copa.com. Points stay more flexible in Capital One's wallet.</p>
+
+  <h2>Program Watch</h2>
+
+  <h3>Bilt Rewards &rarr; World of Hyatt drops to 4:3 — effective January 1, 2027</h3>
+  <p>
+    Bilt posted a notice on its transfer page confirming the 1:1 ratio ends December 31, 2026; from January 1 onward, 1,000 Bilt points yield 750 Hyatt points<sup><a class="cite" href="#s8">[8]</a></sup>. The new ratio applies regardless of Bilt elite tier or which Bilt card you hold. This mirrors Chase's October move devaluing Sapphire Preferred and Ink Preferred to the same 4:3 ratio. Bilt is offering no explanation.
+  </p>
+
+  <h3>United MileagePlus — Europe business saver raised 80K &rarr; 85K miles (effective Dec 4, 2026)</h3>
+  <p>
+    United silently raised the saver business-class award on its own metal between the contiguous US and Europe/Middle East/North Africa from 80,000 to 85,000 miles one-way, with cardholders now paying 76,500 (up from 72,000) and Premier-status cardholders at 72,200<sup><a class="cite" href="#s4">[4]</a></sup>. Partner awards on Lufthansa, Swiss, and Air Canada rose to 93,500 / 85,000 miles. The change was discovered rather than announced.
+  </p>
+
+  <h3>Aeroplan — inactivity expiry extended 18 &rarr; 36 months (effective Nov 29, 2026)</h3>
+  <p>
+    A rare member-positive change: Air Canada's Aeroplan doubled its inactivity window from 18 to 36 months, effective November 29, 2026 for new members and February 1, 2027 for existing members<sup><a class="cite" href="#s9">[9]</a></sup>. Existing members should treat their expiration clocks as reset — nothing expires before November 2029. Earning, redeeming, donating, transferring, or inbound conversions all count as activity.
+  </p>
+
+  <h3>Hilton Honors &rarr; LATAM Pass — ratio still unpublished</h3>
+  <p>
+    Hilton has activated transfers to LATAM Pass but has not disclosed the transfer ratio<sup><a class="cite" href="#s10">[10]</a></sup>. Do not transfer until the ratio is public — a flagged transfer without a published rate is exactly the scenario where points move one-way and a reversal request gets rejected.
+  </p>
+
+  <h2>Today's Play</h2>
+
+  <div class="signal">
+    <p><strong>The 35% Amex &rarr; Marriott window is the one with a ticking clock.</strong> But urgency is not a reason to transfer — Marriott's dynamic chart means the only way to lock in the 35% value is to have a specific hotel-and-date combination open and priced at its current point cost. If that reservation exists, move the exact number of points the booking needs (no round numbers, no buffer) before Dec 10. If it doesn't, let the bonus expire. The Chase &rarr; Virgin 40% is the better strategic play of the month, but only against confirmed partner award space.</p>
+    <p class="yourmove"><strong>Your move:</strong> write down the award you want BEFORE you touch the transfer button. If you can't name the hotel, the date, and the current point cost, you're not ready to transfer.</p>
+  </div>
+
+  <p class="caution">Reminder: transfers from bank points to airline/hotel programs are one-way and irreversible. Confirm award availability and award pricing on the destination program's own site before moving any points. If a figure in this edition does not match the program's own page at the moment you look, trust the program's page — not this brief.</p>
+
+  <h2>The Ledger</h2>
+  <p class="meta">Season 1 · <span class="hit">11–2</span> across 13 graded calls · 53 open</p>
+  <p>
+    No calls graded today — the earliest open-call horizon is December 15, 2026.
+  </p>
+
+  <h3 class="open">New call — logged today · OPEN</h3>
+  <p>
+    <strong>2026-12-06-1</strong> — The current Capital One Miles &rarr; Copa ConnectMiles 30% transfer bonus (extended once already, now ending 2026-12-31) will <em>not</em> be extended again, <em>and</em> Capital One will not run another Capital One &rarr; Copa bonus of 20% or greater between January 1 and February 14, 2027. <span class="meta">Horizon: 2027-02-14.</span>
+  </p>
+  <p class="meta">
+    Basis: Capital One already extended this launch bonus once (12/1 &rarr; 12/31). The Copa partnership only launched November 2, 2026; a 60-day launch window is already generous, and issuers rarely re-up a just-extended launch bonus. Historical Capital One cadence on single-partner bonuses is 90+ days between runs.
+  </p>
+
+  <h2>Sources</h2>
+  <ol class="srcs">
+    <li id="s1">FrequentMiler, "Get a 35% transfer bonus from Amex Membership Rewards to Marriott Bonvoy" <span class="pill">trade</span> — <a href="https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/">frequentmiler.com</a></li>
+    <li id="s2">LoyaltyLobby, "Amex Membership Rewards US To Marriott Bonvoy Conversion Bonus Until December 10, 2026" <span class="pill">trade</span> — <a href="https://loyaltylobby.com/2026/10/25/amex-membership-rewards-us-to-marriott-bonvoy-conversion-bonus-until-december-10-2026/">loyaltylobby.com</a></li>
+    <li id="s3">One Mile at a Time, "Transfer Amex Points To Avianca Lifemiles With 10% Bonus: Worth It?" <span class="pill">trade</span> — <a href="https://onemileatatime.com/deals/amex-avianca-lifemiles-transfer-bonus/">onemileatatime.com</a></li>
+    <li id="s4">View from the Wing, "United Airlines Raises Saver Business Class Awards To Europe" <span class="pill">trade</span> — <a href="https://viewfromthewing.com/united-airlines-raises-saver-business-class-awards-to-europe-even-cardholders-need-more-miles/">viewfromthewing.com</a></li>
+    <li id="s5">AwardWallet, "15% Capital One Miles to Qatar Airways Avios Transfer Bonus" <span class="pill">trade</span> — <a href="https://awardwallet.com/news/airlines/qatar-airways-transfer-bonus/">awardwallet.com</a></li>
+    <li id="s6">AwardWallet, "Transfer Chase Points to Virgin Atlantic With 40% Bonus" <span class="pill">trade</span> — <a href="https://awardwallet.com/news/chase-ultimate-rewards/virgin-atlantic-transfer-bonus/">awardwallet.com</a></li>
+    <li id="s7">AwardWallet, "Transfer Capital One Miles to Copa With a 30% Bonus" <span class="pill">trade</span> — <a href="https://awardwallet.com/news/capital-one-rewards/copa-connectmiles-transfer-partner/">awardwallet.com</a></li>
+    <li id="s8">NerdWallet, "Bilt to Reduce Hyatt Transfer Ratio to 4:3 in 2027" <span class="pill">trade</span> — <a href="https://www.nerdwallet.com/travel/news/bilt-hyatt-devaluation">nerdwallet.com</a></li>
+    <li id="s9">FrequentMiler, "Aeroplan improving points expiration policy: 36 months, extensions, reinstatements, and more" <span class="pill">trade</span> — <a href="https://frequentmiler.com/aeroplan-improving-points-expiration-policy-36-months-extensions-reinstatements-and-more/">frequentmiler.com</a></li>
+    <li id="s10">travelpointspro, "This Week in Points &amp; Miles: Nov 29–Dec 5" <span class="pill">trade</span> — <a href="https://www.travelpointspro.net/post/this-week-in-points-and-miles-2026-12-05">travelpointspro.net</a></li>
+  </ol>
+
+  <nav class="bar">
+    <a href="2026-12-05.html">&larr; YESTERDAY</a>
+    <span class="nav-mid"><a href="./">Today</a><a href="archive.html">Archive</a></span>
+    <span class="next">TOMORROW &rarr;</span>
+  </nav>
+
+  <footer>
+    The Points Brief is AI-synthesized from primary program pages and the established points trade press. Transfers from bank points to airline and hotel programs are one-way and cannot be reversed. Confirm award availability and current terms on the destination program's own site before transferring. No affiliate or referral links appear in this edition.
+  </footer>
+
+</div>
+
+<script>
+const S = "The Points Brief for Sunday, December 6, 2026. Four days remain on the Amex Membership Rewards to Marriott Bonvoy 35 percent transfer bonus, which closes on December 10. Only transfer if you have a specific Marriott reservation on hold — Bonvoy's dynamic chart can eat the 35 percent gain between the time you move points and the time you book. Amex Membership Rewards also has a 10 percent bonus to Avianca LifeMiles through December 16, which is modest compared to Amex's typical 15 percent LifeMiles bonus and Citi's recent 25 percent. Capital One is running two bonuses: 15 percent to Qatar Airways Privilege Club through December 14 — its first-ever Qatar bonus — and 30 percent to Copa Airlines ConnectMiles through December 31. Watch the Copa math: the base ratio is 2 to 1 point 5, so even with 30 percent you are still at under one to one. The best live bonus on the board is Chase Ultimate Rewards to Virgin Atlantic Flying Club at 40 percent, running through December 30. Only transfer against a confirmed ANA or partner award — never on spec. In program watch: Bilt Rewards announced its one-to-one Hyatt ratio drops to 4 to 3 effective January 1, following Chase's October move. United silently raised Europe saver business-class awards from 80,000 to 85,000 miles on December 4. And Air Canada Aeroplan doubled its inactivity expiry window from 18 to 36 months — a rare member-positive change. Today's play: the 35 percent Amex to Marriott window is the one with a ticking clock, but urgency is not a reason to transfer. Write down the specific award you want before you touch the transfer button. The ledger stands at 11 hits, 2 misses, with 53 open calls. Transfers are one-way and irreversible. Confirm every number on the program's own page before moving points.";
+
+function pickVoice() {
+  const voices = window.speechSynthesis.getVoices();
+  return voices.find(v => v.name === 'Daniel')
+      || voices.find(v => v.name === 'Alex')
+      || voices.find(v => v.lang && v.lang.startsWith('en'))
+      || voices[0];
+}
+
+let utter = null;
+function speak() {
+  const btn = document.getElementById('listenBtn');
+  if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.cancel();
+    btn.innerHTML = '&#9654; LISTEN · 3 MIN';
+    return;
+  }
+  utter = new SpeechSynthesisUtterance(S);
+  utter.rate = 0.93;
+  const v = pickVoice();
+  if (v) utter.voice = v;
+  utter.onend = () => { btn.innerHTML = '&#9654; LISTEN · 3 MIN'; };
+  utter.onerror = () => { btn.innerHTML = '&#9654; LISTEN · 3 MIN'; };
+  window.speechSynthesis.speak(utter);
+  btn.innerHTML = '&#9632; STOP';
+}
+
+if (typeof speechSynthesis !== 'undefined' && speechSynthesis.onvoiceschanged !== undefined) {
+  speechSynthesis.onvoiceschanged = pickVoice;
+}
+</script>
+
+</body>
+</html>
