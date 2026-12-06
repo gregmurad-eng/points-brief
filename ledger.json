@@ -782,6 +782,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "call": "The current Capital One Miles to Copa Airlines ConnectMiles 30% transfer bonus (currently extended through 2026-12-31 after an initial 12/1 end date) will NOT be extended again past December 31, 2026, AND Capital One will NOT publicly run another Capital One Miles to Copa Airlines ConnectMiles transfer bonus of 20% or greater between 2027-01-01 and 2027-02-14 inclusive.",
+      "basis": "Capital One already extended this launch bonus once (originally ending 12/1, now 12/31). The Copa transfer partnership only launched November 2, 2026 - a 60-day launch window is generous, and issuers rarely re-up a just-extended launch bonus. Historical Capital One cadence on single-partner bonuses is 90+ days between runs, and the end-of-quarter calendar favors starting fresh rather than extending twice.",
+      "horizon": "2027-02-14",
+      "test": "GRADE HIT if (a) the current 30% bonus ends as scheduled on 2026-12-31 without further extension AND (b) no Capital One Miles to Copa Airlines ConnectMiles transfer bonus of 20% or greater is publicly offered between 2027-01-01 and 2027-02-14 inclusive. GRADE MISS if the bonus is extended past 2026-12-31, OR any Capital One to Copa ConnectMiles bonus of 20% or greater is publicly offered between 2027-01-01 and 2027-02-14, confirmed via Capital One primary page or AwardWallet or FrequentMiler.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
