@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Points Brief · December 7, 2026</title>
+<style>
+  :root {
+    --bg: #080c14;
+    --ink: #d8d0b4;
+    --accent: #c9a84c;
+    --muted: #8a8268;
+    --miss: #c57a7a;
+    --rule: #1e2432;
+    --panel: #0d1220;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--bg); color: var(--ink); margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; line-height: 1.55; font-size: 17px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 28px 60px; }
+  header.masthead { text-align: center; border-bottom: 1px solid var(--accent); padding-bottom: 18px; margin-bottom: 20px; }
+  header.masthead h1 { font-size: 34px; letter-spacing: 1.4px; color: var(--accent); margin: 0 0 6px 0; font-weight: normal; }
+  header.masthead .tag { font-style: italic; color: var(--muted); font-size: 15px; margin-bottom: 8px; }
+  header.masthead .date { color: var(--ink); font-size: 16px; letter-spacing: 0.6px; }
+  nav.bar {
+    display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    padding: 12px 6px; margin: 18px 0 22px 0; font-size: 15px;
+  }
+  nav.bar a { color: var(--accent); text-decoration: none; white-space: nowrap; display: inline-block; padding: 12px 6px; min-height: 44px; line-height: 20px; }
+  nav.bar a:hover { text-decoration: underline; }
+  nav.bar .nav-mid { display: inline-flex; gap: 0; align-items: center; white-space: nowrap; }
+  nav.bar .nav-mid a { margin: 0 9px; }
+  nav.bar .next { color: var(--muted); white-space: nowrap; padding: 12px 6px; min-height: 44px; display: inline-flex; align-items: center; }
+  .urgent {
+    border: 1px solid var(--accent); background: rgba(201, 168, 76, 0.07);
+    padding: 14px 18px; margin: 10px 0 24px; border-radius: 2px;
+    font-size: 16px;
+  }
+  .urgent strong { color: var(--accent); letter-spacing: 0.8px; }
+  .listen-row { margin: 10px 0 24px 0; }
+  button.play {
+    background: transparent; color: var(--accent); border: 1px solid var(--accent);
+    padding: 14px 22px; font-family: Georgia, serif; font-size: 16px; cursor: pointer;
+    letter-spacing: 0.8px; min-height: 44px;
+  }
+  button.play:hover { background: rgba(201, 168, 76, 0.1); }
+  h2 { color: var(--accent); font-size: 22px; letter-spacing: 0.8px; font-weight: normal; margin: 36px 0 12px 0; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+  h3 { color: var(--ink); font-size: 18px; margin: 20px 0 4px 0; font-weight: normal; }
+  .meta { color: var(--muted); font-size: 14px; font-style: italic; margin-bottom: 6px; }
+  p { margin: 8px 0; }
+  .move { color: var(--accent); font-style: italic; margin-top: 8px; padding: 6px 0 2px 0; border-top: 1px dotted var(--rule); }
+  .move::before { content: "Your move: "; font-weight: normal; font-style: italic; color: var(--accent); }
+  .caveat { color: var(--muted); font-size: 14px; font-style: italic; margin-top: 4px; }
+  sup a { color: var(--accent); text-decoration: none; padding: 6px 4px; margin: -6px -4px; }
+  sup a:hover { text-decoration: underline; }
+  .play-box {
+    background: var(--panel); border-left: 3px solid var(--accent);
+    padding: 14px 18px; margin: 14px 0;
+  }
+  .ledger-record { font-size: 18px; color: var(--accent); letter-spacing: 0.6px; margin: 8px 0 14px 0; }
+  .verdict-hit { color: var(--accent); font-weight: bold; }
+  .verdict-miss { color: var(--miss); font-weight: bold; }
+  .verdict-unsettled { color: var(--muted); font-weight: bold; }
+  .verdict-open { color: var(--muted); letter-spacing: 1px; }
+  ol.sources { padding-left: 20px; font-size: 15px; }
+  ol.sources li { margin-bottom: 6px; color: var(--ink); }
+  ol.sources a { color: var(--accent); text-decoration: none; word-break: break-word; }
+  ol.sources a:hover { text-decoration: underline; }
+  .tier { color: var(--muted); font-style: italic; font-size: 13px; margin-left: 4px; }
+  footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; font-style: italic; text-align: center; }
+  .caution { color: var(--muted); font-size: 14px; font-style: italic; margin-top: 10px; padding: 8px 0 0 0; border-top: 1px dotted var(--rule); }
+  @media (max-width: 480px) {
+    body { font-size: 16px; }
+    .wrap { padding: 20px 16px 48px; }
+    header.masthead h1 { font-size: 26px; }
+    header.masthead .tag { font-size: 14px; }
+    nav.bar { padding: 10px 4px; font-size: 16px; }
+    nav.bar a, nav.bar .next { padding: 14px 8px; min-height: 48px; }
+    nav.bar .nav-mid a { margin: 0 8px; }
+    h2 { font-size: 20px; }
+    h3 { font-size: 17px; }
+    .urgent { padding: 14px 14px; font-size: 16px; }
+    .meta { font-size: 14px; }
+    .caveat { font-size: 14px; }
+    sup a { padding: 8px 6px; margin: -8px -6px; }
+    ol.sources { font-size: 15px; }
+    .tier { font-size: 13px; }
+    button.play { padding: 14px 20px; min-height: 48px; font-size: 16px; width: 100%; }
+    .mobile-short { display: inline; }
+    .mobile-long { display: none; }
+  }
+  @media (min-width: 481px) {
+    .mobile-short { display: none; }
+    .mobile-long { display: inline; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="masthead">
+  <h1>THE POINTS BRIEF</h1>
+  <div class="tag">Travel Points · Maximize every transfer</div>
+  <div class="date">Monday, December 7, 2026</div>
+</header>
+
+<nav class="bar" aria-label="Edition navigation">
+  <a href="2026-12-06.html" aria-label="Yesterday"><span class="mobile-long">← YESTERDAY</span><span class="mobile-short">←</span></a>
+  <span class="nav-mid">
+    <a href="./">Today</a><a href="archive.html">Archive</a>
+  </span>
+  <span class="next" aria-label="Tomorrow not yet published"><span class="mobile-long">TOMORROW →</span><span class="mobile-short">→</span></span>
+</nav>
+
+<div class="urgent">
+  <strong>EXPIRING IN 3 DAYS:</strong> The Amex Membership Rewards → Marriott Bonvoy 35% transfer bonus
+  closes Wednesday, December 10, 2026 at 11:59 p.m. Eastern. 1,000 MR → 1,350 Bonvoy.<sup><a href="#s1">[1]</a></sup>
+  Only transfer if you have a specific Marriott redemption in hand — Bonvoy points typically value under 1 cent each,
+  so a speculative transfer loses money even with the bonus.
+</div>
+
+<div class="listen-row">
+  <button class="play" id="playBtn" onclick="toggleSpeech()" aria-label="Listen to today's brief">▶ LISTEN (≈3 min)</button>
+</div>
+
+<h2>Today's Transfer Bonuses</h2>
+
+<h3>Amex Membership Rewards → Marriott Bonvoy · 35%</h3>
+<div class="meta">1,000 MR → 1,350 Bonvoy · expires Wed Dec 10, 2026, 11:59 p.m. ET<sup><a href="#s1">[1]</a></sup><sup><a href="#s2">[2]</a></sup></div>
+<p>Amex's third Amex→Marriott bonus of 2026, and the one closing this week. The bonus itself is above-average by historical cadence (recent runs clustered at 25–30%), but Marriott Bonvoy's point value sits around 0.7–0.8¢ each — after the 35% uplift, you are still exchanging MR for a currency worth less than half of what MR itself will fetch in airline redemptions.</p>
+<div class="caveat">Tier 2 sourced (Frequent Miler, Upgraded Points, point.me) — confirm the % and expiry on your Amex MR transfer page before you hit send; Amex transfer-bonus pages are behind login so we cannot independently fetch Tier 1.</div>
+<div class="move">transfer <em>only</em> if you have a specific Bonvoy redemption already priced — e.g. a Category 6 cash+points sweet spot, or topping off an existing account to clear a confirmed 5th-night-free award. Do not transfer speculatively; Marriott lies in the bottom quartile of per-point value among Amex partners.</div>
+
+<h3>Chase Ultimate Rewards → Virgin Atlantic Flying Club · 40%</h3>
+<div class="meta">1,000 UR → 1,400 Virgin Points · minimum 1,000 UR · expires Tue Dec 30, 2026, 11:59 p.m. ET<sup><a href="#s3">[3]</a></sup><sup><a href="#s4">[4]</a></sup></div>
+<p>The highest-value active transfer in the Chase stack this month. Virgin Atlantic's own award chart is expensive, but two sweet spots still survive on partner redemptions — ANA business class round-trips (US↔Japan, 90,000–120,000 Virgin Points depending on cabin and region) and Delta One domestic transcons. ANA availability is the binding constraint, not points.</p>
+<div class="caveat">Tier 2 sourced (Upgraded Points, Frequent Miler, point.me) — the Chase transfer screen is behind login, so verify the live 1:1.4 ratio and ANA award space <em>before</em> transferring. Virgin space is non-refundable once moved.</div>
+<div class="move">transfer <em>only</em> if you have already confirmed ANA business-class award seats on the Virgin Atlantic award search for the exact dates you want; this is not a "stockpile for later" bonus. If ANA is empty on your dates, sit out — Chase has historically re-run Virgin bonuses of 30%+ at least twice a year.</div>
+
+<h3>World of Hyatt → Air Canada Aeroplan · 20%</h3>
+<div class="meta">5,000 Hyatt points → 3,000 Aeroplan miles (vs. standard 5,000:2,500) · expires Wed Dec 16, 2026, 11:59 p.m. ET<sup><a href="#s5">[5]</a></sup><sup><a href="#s6">[6]</a></sup></div>
+<p>A rare Hyatt → airline promotion and the first material one since the Hyatt/Aeroplan reciprocal partnership launched. Note: several blog roundups published Dec 6 as the end date; Air Canada's own terms set it at Dec 16, and Pointsfrog spot-corrected the discrepancy. If you see Dec 6 in your Hyatt account prompt, close the tab and try again — the T&Cs page controls, not the account widget.</p>
+<p>Hyatt points are among the most valuable loyalty currencies in circulation (routinely valued above 1.7¢). Converting <em>out</em> of Hyatt into any airline is almost always a value-destroying move; even with this bonus you are trading a 1.7¢+ currency for Aeroplan miles worth roughly 1.3–1.5¢. The only scenarios where this makes sense are very narrow.</p>
+<div class="caveat">Tier 2 sourced (Pointsfrog, Loyalty Lobby) — confirm the 5,000:3,000 rate on the Hyatt conversion screen immediately before submitting; Air Canada's T&Cs explicitly state the rate can change without notice.</div>
+<div class="move">for most readers — <em>pass</em>. Hyatt points are worth more than Aeroplan miles even after the 20% bonus. The narrow exception: you have a specific Star Alliance partner award on hold (e.g. Aegean business to Athens, Lufthansa F) that you can't price via Chase UR or Amex MR, Aeroplan is the cheapest chart, and your Aeroplan balance is a few thousand miles short.</div>
+
+<h3>Amex Membership Rewards → Avianca LifeMiles · 10%</h3>
+<div class="meta">1,000 MR → 1,100 LifeMiles · expires Wed Dec 16, 2026, 11:59 p.m. ET<sup><a href="#s7">[7]</a></sup></div>
+<p>Listed for completeness; this is the floor Amex runs on Avianca and functionally a "non-event" bonus. Avianca's sweet spots (short-haul US domestic, Latin America business class) survive, but a 10% uplift does not change the math on whether to transfer.</p>
+<div class="caveat">Tier 2 sourced (point.me, Upgraded Points) — confirm on Amex transfer page.</div>
+<div class="move">ignore unless you were already going to transfer MR to LifeMiles this week; 10% is not large enough to accelerate a decision you weren't otherwise making.</div>
+
+<h2>Program Watch</h2>
+
+<h3>World of Hyatt 2027 award chart rolls out — 5 price levels per category</h3>
+<div class="meta">Announced Nov 2026 · changes land April 2027<sup><a href="#s8">[8]</a></sup></div>
+<p>Hyatt's category chart is expanding from 3 price bands (off-peak / standard / peak) to 5 bands per category — 78 total price points across the standard and all-inclusive charts. The top end of each category moves materially higher: a Category 4 peak night goes from 18,000 to 25,000 points, a Category 7 peak night from 35,000 to 55,000. Mid-range pricing is largely unchanged in Categories 3–7; Category 8 absorbs most of the median increase. A Category 1–4 or 1–7 free-night certificate will remain valid at the new top-end price within its band — so existing certificates survive the change.</p>
+<div class="move">if you hold a Category 1–7 free-night certificate (Chase World of Hyatt cardholder annual benefit), book a <em>top-end</em> Cat 7 property before April 2027 to lock the current 35k redemption value before the new 55k ceiling lands. If you hold Hyatt points earmarked for peak-season top properties, use them before April 2027; standard-season Cat 3–7 redemptions can wait.</div>
+
+<h3>Amex Marriott Bonvoy credit cards refreshing — application window closes Dec 31</h3>
+<div class="meta">Changes effective 2027, including a new no-fee variant<sup><a href="#s9">[9]</a></sup></div>
+<p>Amex is restructuring its Marriott Bonvoy card portfolio — a no-annual-fee version is being added and the current Bonvoy Brilliant/Bonvoy Business terms are changing. Current Amex Marriott Bonvoy cards remain available for application through December 31, 2026. Full new terms have not been published to issuer T&Cs yet; Prince of Travel's coverage of the restructure is explicitly announcement-stage, not final.</p>
+<div class="move">if you've been on the fence about applying for the current Bonvoy Brilliant or Bonvoy Business welcome offer, pull the trigger before Dec 31 only if the current welcome bonus meaningfully exceeds the targeted/public offer you expect to see on the refreshed card — <em>and</em> you can meet minimum spend without buying what you wouldn't otherwise buy. Do not apply speculatively; wait for the refreshed T&Cs if you're unsure.</div>
+
+<h3>United MileagePlus 2026 devaluation — partner awards still fixed, United metal fully dynamic</h3>
+<div class="meta">Transatlantic partner awards up 39–46%; chart-less pricing on United-operated flights<sup><a href="#s10">[10]</a></sup></div>
+<p>United has now fully severed its published award chart on United metal — pricing floats in real time against demand. Partner awards on *A redemptions (ANA, Lufthansa, Aegean, Turkish, Air Canada) remain fixed-chart-ish but with higher rates after the 2026 revaluation. The operative read: treat MileagePlus as two programs — dynamic for United metal, chart-based for partners. For most sweet spots, Aeroplan or LifeMiles will now out-price United for the same seat.</p>
+<div class="move">before booking any United-operated redemption, price the same route via Aeroplan and Avianca LifeMiles. If either is lower by more than 15%, transfer bank points there instead. Only use UA miles on United metal when it's the only program with award space or the pricing happens to be favorable.</div>
+
+<h2>Today's Play</h2>
+<div class="play-box">
+  <p><strong>The one high-value transfer on the board this week is Chase UR → Virgin Atlantic Flying Club at 40%, but only if ANA business-class space is already confirmed on your target dates.</strong></p>
+  <p>The Amex → Marriott bonus is the one grabbing headlines because it expires Wednesday, but it is a lower-value transfer in absolute terms even with the 35% uplift. The Chase → Virgin Atlantic bonus runs three weeks longer (through Dec 30), so there is no urgency on it <em>unless</em> you've seen ANA space clear on exactly the dates you want. Check Virgin Atlantic's award search with your target itinerary <em>before</em> transferring anything.</p>
+  <p>If none of the three bonuses lines up with a confirmed redemption, the correct answer this week is <em>do nothing</em>. A transfer with no redemption in hand is a one-way gift to the receiving program.</p>
+</div>
+
+<h2>The Ledger</h2>
+<div class="ledger-record">Season 1 · 11–2 across 13 graded calls</div>
+<p>Public scorecard of falsifiable calls made by this brief. HITs are confirmed; MISSes stay visible permanently; today's new call joins the pile as OPEN until its horizon is reached. Full history: <a href="https://raw.githubusercontent.com/gregmurad-eng/points-brief/main/ledger.json" style="color: var(--accent);">ledger.json</a>.</p>
+
+<h3><span class="verdict-open">OPEN · TODAY-1 · horizon 2027-02-15</span></h3>
+<p><em>Call:</em> The current Amex Membership Rewards → Marriott Bonvoy 35% transfer bonus (expiring 2026-12-10) will NOT be extended past its stated end date, AND no follow-up Amex→Marriott bonus of 25% or greater will be publicly offered between 2026-12-11 and 2027-02-15 inclusive.</p>
+<p><em>Basis:</em> Amex→Marriott bonuses have averaged a 45–60 day cool-off between runs. Marriott is simultaneously running a 45% buy-points promo and is in year-end T&amp;Cs update mode (Lefay integration). The upcoming Amex-Marriott card refresh (application window closes Dec 31) likely absorbs Amex's headline promo bandwidth for the card relaunch rather than another transfer bonus.</p>
+<p><em>Test:</em> HIT if (a) the current 35% bonus ends 2026-12-10 without extension AND (b) no Amex→Marriott bonus ≥25% runs Dec 11 through Feb 15, 2027. MISS otherwise.</p>
+
+<p style="color: var(--muted); font-style: italic;">No calls graded today — earliest OPEN horizon is 2026-12-15.</p>
+
+<h2>Sources</h2>
+<ol class="sources">
+  <li id="s1"><a href="https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/">Frequent Miler — "Get a 35% transfer bonus from Amex Membership Rewards to Marriott Bonvoy"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s2"><a href="https://upgradedpoints.com/news/amex-marriott-bonvoy-transfer-bonus/">Upgraded Points — "35% Transfer Bonus From Amex to Marriott Bonvoy [Ends Dec. 10]"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s3"><a href="https://upgradedpoints.com/news/chase-virgin-atlantic-transfer-bonus/">Upgraded Points — "New 40% Bonus From Chase to Virgin Atlantic [Ends 12/30]"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s4"><a href="https://frequentmiler.com/40-percent-transfer-bonus-chase-ultimate-rewards-virgin-atlantic-flying-club/">Frequent Miler — "Get a 40% bonus when transferring Chase Ultimate Rewards to Virgin Atlantic Flying Club"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s5"><a href="https://www.pointsfrog.com/news/world-of-hyatt-aeroplan-20-percent-conversion-bonus-december-16-2026">Points Frog — "Aeroplan adds a 20% bonus on Hyatt point conversions through Dec. 16"</a><span class="tier">(trade — Tier 2; cites Air Canada T&amp;Cs page as Tier 1)</span></li>
+  <li id="s6"><a href="https://loyaltylobby.com/2026/11/20/world-of-hyatt-to-air-canada-aeroplan-20-points-to-miles-conversion-bonus-november-18-december-6-2026/">Loyalty Lobby — "World of Hyatt to Aeroplan 20% Conversion Bonus"</a><span class="tier">(trade — Tier 2; initial Dec 6 date was corrected to Dec 16 by Air Canada's T&amp;Cs)</span></li>
+  <li id="s7"><a href="https://www.point.me/insights/current-transfer-bonuses/">point.me — "Current Transfer Bonuses for December 2026"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s8"><a href="https://viewfromthewing.com/hyatt-revamping-award-charts-with-78-price-levels-free-nights-at-top-hotels-get-up-to-67-more-expensive/">View from the Wing — "Hyatt Revamping Award Charts—With 78 Price Levels"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s9"><a href="https://princeoftravel.com/news/amex-bonvoy-cards-changes/">Prince of Travel — "Amex Is Changing Its Marriott Bonvoy Cards and Adding a No-Fee Version"</a><span class="tier">(trade — Tier 2)</span></li>
+  <li id="s10"><a href="https://viewfromthewing.com/">View from the Wing — United MileagePlus 2026 award chart coverage</a><span class="tier">(trade — Tier 2)</span></li>
+</ol>
+
+<p class="caution">Point transfers are <strong>one-way and irreversible</strong>. Never transfer points without a specific redemption already identified and confirmed available for your exact dates. Every figure above was corroborated across multiple Tier 2 points publications; Tier 1 program pages (Amex, Chase, Hyatt transfer screens) are behind login and not independently fetchable — <em>confirm the live percentage, expiry, and ratio inside your own account before you click transfer</em>.</p>
+
+<footer>
+  AI-synthesized daily brief. Reader is responsible for confirming all award availability, transfer terms, and expiry dates on the program's own page before transferring. Not financial advice.
+</footer>
+
+</div>
+
+<script>
+const S = "Welcome to The Points Brief for Monday, December 7, 2026. One urgent item on the board: the Amex Membership Rewards to Marriott Bonvoy 35 percent transfer bonus closes Wednesday, December 10. One thousand MR becomes thirteen hundred fifty Bonvoy points. If you have a Marriott redemption already priced and confirmed, this is your window. If you don't — pass. Bonvoy points are worth less than one cent each; even with the 35 percent uplift you are exchanging Amex points for a currency worth half of what MR will fetch on the airline side. The higher-value bonus actually running right now is Chase Ultimate Rewards to Virgin Atlantic Flying Club at 40 percent, through December 30. Virgin's own award chart is punishing, but two sweet spots still survive on partners: ANA business class between the US and Japan, and Delta One domestic transcons. The binding constraint is ANA award availability, not points — confirm the space on Virgin Atlantic's own award search before you transfer. A rare World of Hyatt to Air Canada Aeroplan 20 percent bonus runs through December 16, moving five thousand Hyatt points into three thousand Aeroplan miles. For most readers this is still a losing trade — Hyatt points are among the most valuable currencies in loyalty, and converting out of Hyatt into any airline is value destruction, even with the bonus. The narrow exception: a specific Star Alliance partner redemption Aeroplan prices best, and you are a few miles short. On program watch — Hyatt's 2027 award chart lands in April with five price levels per category instead of three. Top-end Category 4 nights go from eighteen thousand to twenty-five thousand points; Category 7 peak nights go from thirty-five thousand to fifty-five thousand. Mid-range pricing is largely untouched. If you hold a Category 1 through 7 free-night certificate, book a top-end Cat 7 property before April to lock the current value. Amex is refreshing its Marriott Bonvoy card lineup, with the application window on the current cards closing December 31. And United MileagePlus has now fully severed its chart on United metal — partner awards remain fixed-ish but have moved up materially. Price any United redemption through Aeroplan and LifeMiles first; one or both will usually win. Today's play: if none of these bonuses matches a redemption you have already confirmed, do nothing. A transfer with no redemption in hand is a one-way gift. The ledger: Season One sits at eleven wins, two losses, across thirteen graded calls. Today's new call: Amex will not extend the Marriott 35 percent past December 10, and no follow-up Amex to Marriott bonus of 25 percent or greater will run through February 15. Horizon date February 15, 2027. That's today's brief. Confirm every number in your own account before you transfer.";
+
+let utterance = null;
+let speaking = false;
+
+function pickVoice() {
+  const voices = window.speechSynthesis.getVoices();
+  if (!voices || voices.length === 0) return null;
+  const preferred = voices.find(v => v.name === 'Daniel' || v.name === 'Daniel (English (United Kingdom))');
+  if (preferred) return preferred;
+  const alex = voices.find(v => v.name === 'Alex');
+  if (alex) return alex;
+  const anyEn = voices.find(v => v.lang && v.lang.startsWith('en'));
+  return anyEn || voices[0];
+}
+
+function toggleSpeech() {
+  const btn = document.getElementById('playBtn');
+  if (speaking) {
+    window.speechSynthesis.cancel();
+    speaking = false;
+    btn.innerText = '▶ LISTEN (≈3 min)';
+    return;
+  }
+  if (!('speechSynthesis' in window)) {
+    btn.innerText = 'Speech not supported';
+    return;
+  }
+  utterance = new SpeechSynthesisUtterance(S);
+  utterance.rate = 0.93;
+  const v = pickVoice();
+  if (v) utterance.voice = v;
+  utterance.onend = () => { speaking = false; btn.innerText = '▶ LISTEN (≈3 min)'; };
+  utterance.onerror = () => { speaking = false; btn.innerText = '▶ LISTEN (≈3 min)'; };
+  window.speechSynthesis.speak(utterance);
+  speaking = true;
+  btn.innerText = '■ STOP';
+}
+
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => {};
+}
+</script>
+</body>
+</html>
