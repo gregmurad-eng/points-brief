@@ -794,6 +794,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "call": "The current Amex Membership Rewards to Marriott Bonvoy 35% transfer bonus (expiring 2026-12-10) will NOT be extended past its stated end date, AND no follow-up Amex Membership Rewards to Marriott Bonvoy transfer bonus of 25% or greater will be publicly offered between 2026-12-11 and 2027-02-15 inclusive.",
+      "basis": "Amex to Marriott bonuses have averaged 45-60 day cool-off between runs, and the current 35% is Amex third Amex to Marriott bonus of 2026. Running another 25%+ bonus inside 10 weeks would break that cadence. Marriott is already discounting its own currency this week (45% Buy Points promo through 12/7) and is in year-end T and C update mode (Lefay integration, Nov 2026) - partners typically let the program catch its breath, not pile another inflow promo on top. The upcoming Amex-Marriott Bonvoy card refresh (application window closes 2026-12-31) further argues for Amex preserving headline promo bandwidth for the card relaunch rather than spending it on a back-to-back transfer bonus.",
+      "horizon": "2027-02-15",
+      "test": "GRADE HIT if (a) the current 35% bonus ends as scheduled on 2026-12-10 without extension AND (b) no Amex Membership Rewards to Marriott Bonvoy transfer bonus of 25% or greater is publicly offered to US cardholders at any point between 2026-12-11 and 2027-02-15 inclusive, evidenced by Amex own transfer page, a Marriott Bonvoy promo page, or Tier 1 or Tier 2 confirmation. GRADE MISS if the current bonus is extended past 2026-12-10, OR any Amex to Marriott bonus of 25% or greater is announced or live between 2026-12-11 and 2027-02-15. Amex to Marriott bonuses below 25% do NOT trigger a MISS.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
