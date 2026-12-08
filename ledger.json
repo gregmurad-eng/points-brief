@@ -700,7 +700,7 @@
       "evidence": null
     },
     {
-      "id": "TODAY-1",
+      "id": "2026-11-24-1",
       "date": "2026-11-24",
       "call": "After both the current Amex Membership Rewards to Virgin Atlantic Flying Club 30% transfer bonus (through 2026-11-30) and the Chase Ultimate Rewards to Virgin Atlantic Flying Club 40% transfer bonus (through 2026-12-30) end, no new Amex MR to Virgin Atlantic Flying Club transfer bonus of 30 percent or greater will be publicly offered to US cardholders at any point between 2026-12-31 and 2027-02-28 inclusive.",
       "basis": "Simultaneous Amex and Chase bonuses to the same airline is an uncommon alignment driven by Virgin Atlantic pushing load factor on transatlantic. Historically, when Amex runs a top-of-range (30%+) MR to Virgin Atlantic promotion, the follow-on cool-off period before another 30%+ Amex to VS promo has consistently run four to six months. A back-to-back 30%+ Amex to VS bonus inside 90 days would break that cadence and would almost certainly require Virgin Atlantic co-funding that is already being deployed via the Chase side right now.",
@@ -802,6 +802,18 @@
       "basis": "Amex to Marriott bonuses have averaged 45-60 day cool-off between runs, and the current 35% is Amex third Amex to Marriott bonus of 2026. Running another 25%+ bonus inside 10 weeks would break that cadence. Marriott is already discounting its own currency this week (45% Buy Points promo through 12/7) and is in year-end T and C update mode (Lefay integration, Nov 2026) - partners typically let the program catch its breath, not pile another inflow promo on top. The upcoming Amex-Marriott Bonvoy card refresh (application window closes 2026-12-31) further argues for Amex preserving headline promo bandwidth for the card relaunch rather than spending it on a back-to-back transfer bonus.",
       "horizon": "2027-02-15",
       "test": "GRADE HIT if (a) the current 35% bonus ends as scheduled on 2026-12-10 without extension AND (b) no Amex Membership Rewards to Marriott Bonvoy transfer bonus of 25% or greater is publicly offered to US cardholders at any point between 2026-12-11 and 2027-02-15 inclusive, evidenced by Amex own transfer page, a Marriott Bonvoy promo page, or Tier 1 or Tier 2 confirmation. GRADE MISS if the current bonus is extended past 2026-12-10, OR any Amex to Marriott bonus of 25% or greater is announced or live between 2026-12-11 and 2027-02-15. Amex to Marriott bonuses below 25% do NOT trigger a MISS.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
+    },
+    {
+      "id": "2026-12-08-1",
+      "date": "2026-12-08",
+      "call": "Following the Bilt Rewards to World of Hyatt transfer-ratio devaluation from 1:1 to 4:3 effective 2027-01-01, Bilt will NOT publicly offer any Bilt Rewards to World of Hyatt transfer bonus of any percentage greater than 0% to US cardholders at any point between 2027-01-01 and 2027-03-31 inclusive.",
+      "basis": "Bilt has never publicly run a Bilt-to-Hyatt transfer bonus in its history. The entire Bilt-to-Hyatt value proposition was the baseline 1:1 ratio itself, which Bilt is now cutting. Programs almost never soften a devaluation with a promotional offset inside the first quarter \u2014 doing so would be a public admission that the devaluation overshot. The economics also run against Bilt: Hyatt is the partner demanding better ratios across the board (Chase Preferred already moved to 4:3 on Oct 1, 2026), so Bilt has no leverage to co-fund a bonus.",
+      "horizon": "2027-03-31",
+      "test": "GRADE HIT if no public Bilt Rewards to World of Hyatt transfer bonus of any percentage greater than 0% is active or announced for US cardholders between 2027-01-01 and 2027-03-31 inclusive, confirmed via Bilts Hyatt partner page or Tier 1/Tier 2 confirmation. GRADE MISS if any Bilt to Hyatt bonus greater than 0% is publicly offered or announced to US cardholders during that window.",
       "status": "OPEN",
       "graded_on": null,
       "verdict": null,
