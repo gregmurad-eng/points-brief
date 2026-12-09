@@ -818,6 +818,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-09-1",
+      "date": "2026-12-09",
+      "call": "After the current World of Hyatt to Air Canada Aeroplan 20 percent conversion bonus (expires 2026-12-16) ends, this Hyatt to Aeroplan pairing will NOT publicly offer another conversion bonus of any percentage greater than zero between 2026-12-17 and 2027-04-16 inclusive.",
+      "basis": "Hyatt and Aeroplan launched in 2024 as the first hotel-to-airline loyalty partnership. Promotional conversion bonuses on this pairing have historically been rare, roughly twice yearly with 4-6 month gaps between runs. The current 20 percent bonus launched 2026-11-18. A follow-up within four months would be an unusually fast cadence for this pair and would signal a shift in Hyatt or Aeroplan promotional strategy.",
+      "horizon": "2027-04-16",
+      "test": "GRADE HIT if no World of Hyatt to Air Canada Aeroplan conversion bonus of any percentage greater than zero is publicly offered or active between 2026-12-17 and 2027-04-16 inclusive, confirmed via Aeroplan official conversion promotions page and World of Hyatt partner-transfer page. GRADE MISS if any such bonus (>0%) is publicly announced or active during that window.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
