@@ -830,6 +830,18 @@
       "graded_on": null,
       "verdict": null,
       "evidence": null
+    },
+    {
+      "id": "2026-12-10-1",
+      "date": "2026-12-10",
+      "call": "Amex Membership Rewards will NOT publicly launch any Amex MR to Hilton Honors transfer bonus of any percentage greater than zero at any point between December 11, 2026 and March 10, 2027.",
+      "basis": "The last Amex MR to Hilton bonus was a 20% promo July 1-14, 2026. Amex to Hilton bonuses have run roughly 1-2 times per year, concentrated in Q2 and Q3 (June, July). An out-of-season Q4/Q1 Amex-Hilton bonus would be unusual, and Hilton has not been pushing transfer-driven acquisition the way Marriott/IHG have in late 2026.",
+      "horizon": "2027-03-10",
+      "test": "GRADE HIT if no Amex Membership Rewards to Hilton Honors transfer bonus (any percentage greater than zero) is publicly offered to US cardholders between 2026-12-11 and 2027-03-10. GRADE MISS if any Amex to Hilton bonus is announced or live during that window.",
+      "status": "OPEN",
+      "graded_on": null,
+      "verdict": null,
+      "evidence": null
     }
   ]
 }
